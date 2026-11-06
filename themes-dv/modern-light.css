@@ -1,0 +1,29 @@
+.mfdv-grid.light, .modern-light {
+    background-color: #ffffff;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.mfdv-grid.light, .modern-light .mfdv-grid-header,
+.mfdv-grid.light, .modern-light .mfdv-grid-scroll-wrapper div {
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.mfdv-grid.light, .modern-light .mfdv-grid-data-table>div:nth-child(even):not(.mfdv-grid-group-row) {
+    background-color: #f1f5f9;
+}
+
+.mfdv-grid.light, .modern-light .mfdv-grid-cell {
+    padding: 10px;
+    border-right: 1px solid #cbd5e1;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+.mfdv-grid.light, .modern-light .mfdv-grid-row-header {
+    background-color: #f8fafc;
+    border-right: 1px solid #cbd5e1;
+    border-bottom: 1px solid #cbd5e1;
+}

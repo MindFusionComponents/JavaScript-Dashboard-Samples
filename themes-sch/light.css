@@ -1,0 +1,457 @@
+/**
+ * MindFusion.Scheduling Modern-Light Theme
+ * Fully integrated with the Nordic Cool Light palette
+ */
+
+/* ========================================================
+   SELECTION & BASE PLANNER STYLES
+   ======================================================== */
+.mfp-planner.light,
+.light .mfp-planner,
+.light.mfp-planner {
+    background-color: #ffffff;
+    color: #0f172a;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-family: 'system-ui', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    overflow: hidden;
+}
+
+.mfp-planner.light .mfp-selection,
+.light .mfp-planner .mfp-selection {
+    background-color: rgba(2, 132, 199, 0.15);
+    border: 1px dashed #0284c7;
+}
+
+/* ========================================================
+   HEADERS, TITLES & NAVIGATION
+   ======================================================== */
+.mfp-planner.light .mfp-header,
+.light .mfp-planner .mfp-header,
+.mfp-planner.light .mfp-header-weekdays,
+.light .mfp-planner .mfp-header-weekdays,
+.mfp-planner.light .mfp-header-timeline,
+.light .mfp-planner .mfp-header-timeline,
+.mfp-planner.light .mfp-header-group,
+.light .mfp-planner .mfp-header-group {
+    background-color: #f8fafc;
+    color: #0f172a;
+    border-color: #e2e8f0;
+}
+
+.mfp-planner.light .mfp-header .mfp-title,
+.light .mfp-planner .mfp-header .mfp-title,
+.mfp-month-view.light .mfp-header .mfp-title,
+.light .mfp-month-view .mfp-header .mfp-title,
+.mfp-month-range-view.light .mfp-header .mfp-title,
+.light .mfp-month-range-view .mfp-header .mfp-title {
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.mfp-planner.light .mfp-header-weekdays,
+.light .mfp-planner .mfp-header-weekdays {
+    background-color: #f1f5f9;
+    color: #64748b;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.mfp-planner.light .mfp-header a,
+.light .mfp-planner .mfp-header a {
+    color: #0f172a;
+}
+
+.mfp-planner.light .mfp-cue,
+.light .mfp-planner .mfp-cue {
+    color: #0284c7;
+}
+
+/* ========================================================
+   MONTH VIEWS (Month & MonthRange)
+   ======================================================== */
+.mfp-month-view.light,
+.light .mfp-month-view,
+.mfp-month-range-view.light,
+.light .mfp-month-range-view {
+    background-color: #ffffff;
+    color: #0f172a;
+}
+
+.mfp-month-view.light .mfp-week,
+.light .mfp-month-view .mfp-week {
+    border-top: 1px solid #e2e8f0;
+    background-color: #ffffff;
+}
+
+.mfp-month-view.light .mfp-content .mfp-wrap .mfp-bg-row .mfp-bg-cell,
+.light .mfp-month-view .mfp-content .mfp-wrap .mfp-bg-row .mfp-bg-cell {
+    border-right: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.mfp-month-view.light .mfp-bg-cell-header,
+.light .mfp-month-view .mfp-bg-cell-header {
+    border-color: #e2e8f0;
+    color: #64748b;
+}
+
+.mfp-month-view.light .mfp-weekend-cell,
+.light .mfp-month-view .mfp-weekend-cell {
+    background-color: #f8fafc;
+}
+
+.mfp-month-view.light .mfp-weekend-cell .mfp-bg-cell-header,
+.light .mfp-month-view .mfp-weekend-cell .mfp-bg-cell-header {
+    color: #0284c7;
+}
+
+.mfp-month-view.light .mfp-weeknumbers,
+.light .mfp-month-view .mfp-weeknumbers {
+    background-color: #f8fafc;
+    color: #94a3b8;
+    border-right: 1px solid #e2e8f0;
+}
+
+/* ========================================================
+   WEEK VIEW
+   ======================================================== */
+.mfp-week-view.light,
+.light .mfp-week-view {
+    background-color: #ffffff;
+    color: #0f172a;
+}
+
+.mfp-week-view.light .mfp-bg-cell,
+.light .mfp-week-view .mfp-bg-cell {
+    border-right: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.mfp-week-view.light .mfp-bg-cell-header,
+.light .mfp-week-view .mfp-bg-cell-header {
+    color: #64748b;
+}
+
+.mfp-week-view.light .mfp-weekend-cell .mfp-bg-cell-header,
+.light .mfp-week-view .mfp-weekend-cell .mfp-bg-cell-header {
+    color: #0284c7;
+}
+
+/* ========================================================
+   TIMETABLE VIEW
+   ======================================================== */
+.mfp-timetable-view.light,
+.light .mfp-timetable-view {
+    background-color: #ffffff;
+    color: #0f172a;
+}
+
+.mfp-timetable-view.light .mfp-header,
+.light .mfp-timetable-view .mfp-header {
+    background-color: #f8fafc;
+    color: #0f172a;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.mfp-timetable-view.light .mfp-header .mfp-title-table tr.mfp-group-row,
+.light .mfp-timetable-view .mfp-header .mfp-title-table tr.mfp-group-row {
+    background-color: #f8fafc;
+    color: #0f172a;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.mfp-timetable-view.light .mfp-header-timeline,
+.light .mfp-timetable-view .mfp-header-timeline {
+    background-color: #f8fafc;
+    color: #64748b;
+    border-right: 1px solid #e2e8f0;
+}
+
+.mfp-timetable-view.light .mfp-header-timeline .mfp-hour,
+.light .mfp-timetable-view .mfp-header-timeline .mfp-hour {
+    border-top: 1px solid #e2e8f0;
+    color: #0f172a;
+}
+
+.mfp-timetable-view.light .mfp-header-timeline .mfp-time,
+.light .mfp-timetable-view .mfp-header-timeline .mfp-time {
+    border-top: 1px dotted #e2e8f0;
+    color: #94a3b8;
+}
+
+.mfp-timetable-view.light .mfp-content .mfp-column,
+.light .mfp-timetable-view .mfp-content .mfp-column {
+    border-right: 1px solid #e2e8f0;
+}
+
+.mfp-timetable-view.light .mfp-content .mfp-column .mfp-cell,
+.light .mfp-timetable-view .mfp-content .mfp-column .mfp-cell {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* ========================================================
+   RESOURCE VIEW
+   ======================================================== */
+.mfp-resource-view.light,
+.light .mfp-resource-view {
+    background-color: #ffffff;
+    color: #0f172a;
+}
+
+.mfp-resource-view.light .mfp-header,
+.light .mfp-resource-view .mfp-header,
+.mfp-resource-view.light .mfp-header-group,
+.light .mfp-resource-view .mfp-header-group {
+    background-color: #f8fafc;
+    color: #0f172a;
+    border-color: #e2e8f0;
+}
+
+.mfp-resource-view.light .mfp-wrapper .mfp-content .mfp-wrap .mfp-lane-table td,
+.light .mfp-resource-view .mfp-wrapper .mfp-content .mfp-wrap .mfp-lane-table td {
+    border-bottom: 1px solid #e2e8f0;
+    border-right: 1px solid #e2e8f0;
+}
+
+/* ========================================================
+   LIST VIEWS (Horizontal & Vertical)
+   ======================================================== */
+.mfp-list-view.light,
+.light .mfp-list-view,
+.mfp-vertical-list-view.light,
+.light .mfp-vertical-list-view {
+    background-color: #ffffff;
+    color: #0f172a;
+}
+
+.mfp-list-view.light .mfp-bg-cell-header,
+.light .mfp-list-view .mfp-bg-cell-header,
+.mfp-vertical-list-view.light .mfp-bg-cell-header,
+.light .mfp-vertical-list-view .mfp-bg-cell-header {
+    background-color: #f8fafc;
+    color: #64748b;
+}
+
+.mfp-list-view.light .mfp-content .mfp-wrap .mfp-bg-row .mfp-bg-cell,
+.light .mfp-list-view .mfp-content .mfp-wrap .mfp-bg-row .mfp-bg-cell,
+.mfp-vertical-list-view.light .mfp-bg-cell,
+.light .mfp-vertical-list-view .mfp-bg-cell {
+    border-right: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* ========================================================
+   APPOINTMENTS & ITEMS
+   ======================================================== */
+.mfp-planner.light .mfp-item,
+.light .mfp-planner .mfp-item {
+    background-color: #0284c7;
+    color: #ffffff;
+    border: 1px solid #0369a1;
+    border-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.mfp-planner.light .mfp-item .mfp-subject,
+.light .mfp-planner .mfp-item .mfp-subject {
+    background-color: transparent;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.mfp-planner.light .mfp-item-vertical .mfp-subject,
+.light .mfp-planner .mfp-item-vertical .mfp-subject {
+    background-color: rgba(2, 132, 199, 0.95);
+}
+
+.mfp-planner.light .mfp-selected .mfp-item,
+.light .mfp-planner .mfp-selected .mfp-item,
+.mfp-planner.light .mfp-item.mfp-selected,
+.light .mfp-planner .mfp-item.mfp-selected,
+.mfp-planner.light .mfp-item-horizontal.mfp-selected .mfp-subject,
+.light .mfp-planner .mfp-item-horizontal.mfp-selected .mfp-subject {
+    background-color: #db2777;
+    border-color: #be185d;
+    color: #ffffff;
+}
+
+/* ========================================================
+   POPUP FORMS & CONTROLS (Elevated Card Design)
+   ======================================================== */
+.mfp-popup.light,
+.light .mfp-popup {
+    color: #0f172a;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04), 0 0 0 1px rgba(2, 132, 199, 0.2);
+    overflow: hidden;
+    padding-bottom: 8px;
+}
+
+.mfp-popup.light .mfp-popup-header,
+.light .mfp-popup .mfp-popup-header {
+    color: #0f172a;
+    background-color: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 10px 14px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.mfp-popup.light .mfp-popup-header a.mfp-close-button,
+.light .mfp-popup .mfp-popup-header a.mfp-close-button,
+.mfp-popup.light .mfp-popup-header a.mfp-close-button:before,
+.light .mfp-popup .mfp-popup-header a.mfp-close-button:before {
+    color: #64748b !important;
+    font-size: 18px;
+    line-height: 16px;
+    text-decoration: none;
+    opacity: 0.85;
+    filter: none;
+    display: inline-block;
+}
+
+.mfp-popup.light .mfp-popup-header a.mfp-close-button:hover,
+.light .mfp-popup .mfp-popup-header a.mfp-close-button:hover,
+.mfp-popup.light .mfp-popup-header a.mfp-close-button:hover:before,
+.light .mfp-popup .mfp-popup-header a.mfp-close-button:hover:before {
+    color: #0284c7 !important;
+    opacity: 1;
+}
+
+.mfp-popup.light .mfp-popup-content,
+.light .mfp-popup .mfp-popup-content {
+    padding: 10px 14px;
+    color: #0f172a;
+}
+
+.mfp-popup.light .mfp-popup-content .mfp-popup-title,
+.light .mfp-popup .mfp-popup-content .mfp-popup-title {
+    color: #0284c7;
+    font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+/* Bright, easily readable labels */
+.mfp-popup.light label,
+.light .mfp-popup label,
+.mfp-popup.light .mfp-text-label,
+.light .mfp-popup .mfp-text-label,
+.mfp-popup.light .mfp-text-label-fixed,
+.light .mfp-popup .mfp-text-label-fixed {
+    color: #334155;
+    font-weight: 500;
+}
+
+/* High-contrast sunken input fields */
+.mfp-popup.light .mfp-popup-content .mfp-text-box,
+.light .mfp-popup .mfp-popup-content .mfp-text-box,
+.mfp-popup.light .mfp-popup-content .mfp-text-area,
+.light .mfp-popup .mfp-popup-content .mfp-text-area,
+.mfp-popup.light .mfp-popup-content .mfp-dropDown-list,
+.light .mfp-popup .mfp-popup-content .mfp-dropDown-list,
+.mfp-popup.light .mfp-popup-content .mfp-edit-box input,
+.light .mfp-popup .mfp-popup-content .mfp-edit-box input {
+    background-color: #ffffff;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.mfp-popup.light .mfp-popup-content .mfp-text-box:focus,
+.light .mfp-popup .mfp-popup-content .mfp-text-box:focus,
+.mfp-popup.light .mfp-popup-content .mfp-text-area:focus,
+.light .mfp-popup .mfp-popup-content .mfp-text-area:focus,
+.mfp-popup.light .mfp-popup-content .mfp-dropDown-list:focus,
+.light .mfp-popup .mfp-popup-content .mfp-dropDown-list:focus {
+    border-color: #0284c7;
+    outline: 1px solid #0284c7;
+    box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.2);
+}
+
+/* Dropdown list items & background */
+.mfp-popup.light .mfp-popup-content select,
+.light .mfp-popup .mfp-popup-content select {
+    background-color: #ffffff;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+}
+
+.mfp-popup.light .mfp-popup-content select option,
+.light .mfp-popup .mfp-popup-content select option {
+    background-color: #ffffff;
+    color: #0f172a;
+}
+
+/* Checkbox and radio labels */
+.mfp-popup.light .mfp-popup-content .mfp-checkbox-list,
+.light .mfp-popup .mfp-popup-content .mfp-checkbox-list {
+    background-color: #ffffff;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 6px;
+}
+
+.mfp-popup.light .mfp-popup-content .mfp-checkbox-list tr:hover,
+.light .mfp-popup .mfp-popup-content .mfp-checkbox-list tr:hover {
+    background-color: #f1f5f9;
+    color: #0284c7;
+}
+
+/* Action Buttons */
+.mfp-popup.light a.mfp-button,
+.light .mfp-popup a.mfp-button {
+    color: #ffffff;
+    background-color: #0284c7;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 16px;
+    font-weight: 600;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.mfp-popup.light a.mfp-button:hover,
+.light .mfp-popup a.mfp-button:hover {
+    background-color: #0284c7;
+    box-shadow: 0 4px 6px -1px rgba(2, 132, 199, 0.25);
+}
+
+.mfp-popup.light a.mfp-button:active,
+.light .mfp-popup a.mfp-button:active {
+    background-color: #0369a1;
+    transform: translateY(1px);
+}
+
+/* Date / Time Picker Popup */
+.mfp-popup.light .mfp-dtpicker,
+.light .mfp-popup .mfp-dtpicker {
+    background-color: #ffffff;
+    border: 1px solid #0284c7;
+    color: #0f172a;
+    border-radius: 8px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.mfp-popup.light .mfp-dtpicker .mfp-header,
+.light .mfp-popup .mfp-dtpicker .mfp-header {
+    background-color: #f8fafc;
+    color: #0f172a;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.mfp-popup.light .mfp-dtpicker .mfp-dtpicker-content td:hover,
+.light .mfp-popup .mfp-dtpicker .mfp-dtpicker-content td:hover {
+    background-color: #0284c7;
+    color: #ffffff;
+    border-radius: 4px;
+}

@@ -1,0 +1,120 @@
+.mfb-dashboard.light {
+    background-color: #f8fafc;
+}
+
+.mfb-dashboard.light .mfb-widget-container-empty {
+    background-color: #ffffff;
+    border: dashed 2px #cbd5e1;
+    border-radius: 8px;
+}
+
+.mfb-dashboard.light .mfb-widget-container-empty.mfc-active {
+    background-color: #f0f9ff;
+    border: 2px solid #0284c7;
+}
+
+.mfb-dashboard.light .mfb-widget-container-full {
+    background-color: #ffffff;
+    border: solid 1px #e2e8f0;
+    border-radius: 8px;
+}
+
+.mfb-dashboard.light .mfb-widget-container-full.mfc-active {
+    border: 1px solid #0284c7;
+}
+
+.mfb-dashboard.light .mfb-widget-container-full:has(.mfb-widget-not-set) {
+    background-color: #ffffff;
+}
+
+.mfb-dashboard.light .mfb-kpi-widget {
+    font-family: system-ui, -apple-system, sans-serif;
+    text-align: center;
+    /*display: grid;*/
+    height: 100%;
+    padding: 10px;
+}
+
+.mfb-dashboard.light .mfb-kpi-widget .mfb-kpi-header {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #64748b;
+}
+
+.mfb-dashboard.light .mfb-kpi-widget .mfb-kpi-value {
+    color: #0284c7;
+    font-size:xx-large;
+    font-size: 1.8rem;
+    font-weight: 700;
+    /* overflow: visible;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1; */
+}
+
+.mfb-dashboard.light .mfb-label-widget {
+    font-size: 1.1rem;
+    font-weight: 600;
+    background-color: #0284c7;
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Gauge styling - Corrected to use .mfg-linear-gauge and .mfg-oval-gauge with --mfg- variables */
+.mfb-dashboard.light .mfg-linear-gauge,
+.mfb-dashboard.light .mfg-oval-gauge {
+    --mfg-gauge-background: transparent;
+    --mfg-gauge-stroke: #cbd5e1;
+    --mfg-gauge-stroke-thickness: 1;
+
+    --mfg-gauge-scale-background: transparent;       /* Seamlessly transparent clock/gauge face */
+    --mfc-gauge-scale-background: transparent;
+    --mfg-gauge-scale-stroke: #94a3b8;
+    --mfc-gauge-scale-stroke: #94a3b8;
+    --mfg-gauge-scale-stroke-thickness: 1;
+    --mfc-gauge-scale-stroke-thickness: 1;
+
+    --mfg-gauge-pointer-background: #ea580c;         /* Tangerine Orange needle */
+    --mfg-gauge-pointer-stroke: #ea580c;
+    --mfg-gauge-pointer-stroke-thickness: 1;
+
+    --mfg-gauge-tick-background: #0f172a;            /* Crisp dark ticks & dial numbers for high visibility */
+    --mfc-gauge-tick-background: #0f172a;
+    --mfg-gauge-tick-stroke: #475569;                /* Subdued border stroke */
+    --mfc-gauge-tick-stroke: #475569;
+    --mfg-gauge-tick-stroke-thickness: 1;
+    --mfc-gauge-tick-stroke-thickness: 1;
+
+    --mfg-gauge-font-name: 'system-ui', -apple-system, sans-serif;
+    --mfg-gauge-font-size: 11;                       /* Unitless font size! */
+    --mfg-gauge-font-style: bold;
+}
+
+/* KPI Trend Indicators */
+.mfb-dashboard.light .mfb-kpi-widget .mfb-kpi-change {
+    font-size: 1.1rem;
+    font-weight: 600;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.mfb-dashboard.light .mfb-kpi-widget-trend-up .mfb-kpi-change {
+    color: #059669;                                  /* Beautiful Emerald Green for gains */
+}
+
+.mfb-dashboard.light .mfb-kpi-widget-trend-up .mfb-kpi-change:before {
+    content: "⬆ ";
+}
+
+.mfb-dashboard.light .mfb-kpi-widget-trend-down .mfb-kpi-change {
+    color: #dc2626;                                  /* Coral Red for losses */
+}
+
+.mfb-dashboard.light .mfb-kpi-widget-trend-down .mfb-kpi-change:before {
+    content: "⬇ ";
+}

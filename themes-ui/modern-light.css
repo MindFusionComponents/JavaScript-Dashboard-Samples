@@ -1,0 +1,245 @@
+.mfc-accordion.light, .modern-light 
+{
+    color: #0f172a;
+    background-color: #ffffff;
+}
+.mfc-accordion.light, .modern-light .mfc-accordionitem-header
+{
+    padding: 10px;
+}
+.mfc-accordion.mfc-accordion.light, .modern-light .mfc-accordionitem-header > a
+{
+    padding-left: 5px;
+    color: #0f172a;
+}
+.mfc-accordion.light, .modern-light .mfc-listview-item.mfc-active .mfc-accordionitem-header
+{
+    background-color: #f1f5f9;
+    color: #0284c7;
+}
+.mfc-accordion.light, .modern-light .mfc-listview-item.mfc-selected .mfc-accordionitem-header
+{
+    color: #0284c7;
+    background-color: #f8fafc;
+}
+.mfc-calendar.light, .modern-light
+{
+    border: solid 1px #cbd5e1;
+}
+.mfc-calendar-view.light, .modern-light {
+    color: #0f172a;
+    background-color: #ffffff;
+}
+.mfc-calendar-view.light, .modern-light .mfc-calendar-header,
+.mfc-calendar.light, .modern-light .mfc-calendar-footer
+{
+    color: #0f172a;
+    background-color: #f8fafc;
+    padding: 2px; 
+}
+.mfc-calendar-view.light, .modern-light .mfc-calendar-header
+{
+    border-bottom: solid 1px #e2e8f0;
+}
+.mfc-calendar.light, .modern-light .mfc-calendar-content
+{
+    padding: 4px;
+    font-size: smaller;
+}
+.mfc-calendar-view.light, .modern-light .mfc-calendar-content div[data-value]:hover
+{
+    color: #0284c7;
+}
+.mfc-calendar.light, .modern-light .mfc-calendar-content .mfc-selected,
+.mfc-calendar-view.light, .modern-light .mfc-calendar-content .mfc-selected
+{
+    border: 0;
+    background-color: #0284c7;
+    color: #ffffff;
+}
+.mfc-calendar.light, .modern-light .mfc-calendar-content div[data-value].mfc-selected:hover,
+.mfc-calendar-view.light, .modern-light .mfc-calendar-content div[data-value].mfc-selected:hover
+{
+    color: #ffffff;
+}
+.mfc-checklistbox.light, .modern-light 
+{
+    color: #0f172a;
+    background-color: #ffffff;
+}
+.mfc-checklistbox.light, .modern-light .mfc-listview-item.mfc-selected
+{
+    background-color: #e0f2fe;
+    color: #0284c7;
+}
+.mfc-checklistpicker.light, .modern-light > span
+{
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+.mfc-dialog.light, .modern-light .mfc-dialog-button {
+    font-weight: bold;
+    color: #0f172a;
+    background-color: #f1f5f9;
+    border: solid 1px #cbd5e1;
+    padding: 10px;
+}
+.mfc-dialog.light, .modern-light .mfc-dialog-button:hover
+{
+    color: #ffffff;
+    background-color: #0284c7;
+    border: solid 1px #0284c7;
+}
+.mfc-listview.light, .modern-light 
+{
+    background-color: #ffffff;
+    color: #0f172a;
+}
+.mfc-listview.light, .modern-light .mfc-listview-item
+{
+    border-bottom: solid 1px #e2e8f0;
+    padding: 10px;
+}
+.mfc-listview.light, .modern-light .mfc-listview-item.mfc-active
+{
+    color: #0284c7;
+    background-color: #f1f5f9;
+}
+.mfc-listview.light, .modern-light .mfc-listview-item.mfc-selected
+{
+    color: #0284c7;
+    background-color: #e0f2fe;
+}
+.mfc-menu-content.light, .modern-light 
+{
+    color: #0f172a;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: 1px solid #cbd5e1;
+}
+.mfc-menu-content.light, .modern-light .mfc-menuitem-header
+{
+    justify-content: flex-start;
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+.mfc-menu-content.light, .modern-light .mfc-menuitem-header > a
+{
+    padding: 5px;
+    color: #0f172a;
+}
+.mfc-menu-content.light, .modern-light .mfc-menuitem.mfc-active > .mfc-menuitem-header > a::before
+{
+    content: " ";
+    width: 6px;
+    height: 100%;
+    background-color: #0284c7;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.mfc-menu-content.light, .modern-light .mfc-menuitem-header .mfc-menuitem-image::after
+{
+    border-top-color: #0f172a;
+}
+.mfc-menu-content.light, .modern-light.mfc-menuitem-children
+{
+    border-left: 2px solid #cbd5e1;
+}
+.mfc-picker.light, .modern-light
+{
+    outline: none;
+    background-color: #ffffff;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+}
+.mfc-picker.light, .modern-light:focus
+{
+    border-color: #0284c7;
+}
+.mfc-picker-button.light, .modern-light
+{
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+.mfc-picker-button.light, .modern-light:hover
+{
+    background-color: #0284c7;
+    color: #ffffff;
+}
+.mfc-tabcontrol.light, .modern-light .mfc-tabstrip
+{
+    color: #0f172a;
+    background-color: transparent;
+}
+.mfc-tabcontrol.light, .modern-light .mfc-tabstrip .mfc-toolstrip-item
+{
+    background-color: #f1f5f9;
+    color: #64748b;
+}
+.mfc-tabcontrol.light, .modern-light .mfc-tabstrip .mfc-toolstrip-item.mfc-selected
+{
+    background-color: #ffffff;
+    color: #0284c7;
+}
+.mfc-tabcontrol.light, .modern-light > ul
+{
+    border: none;
+    background-color: #ffffff;
+    color: #0f172a;
+}
+.mfc-tabcontrol.light, .modern-light .mfc-tabbutton-close
+{
+    background-image: url("icons/b_remove.png");
+}
+.mfc-tabstrip.light, .modern-light ul {
+    background-color: #f8fafc;
+}
+.mfc-toolstrip.light, .modern-light
+{
+    background-color: #f8fafc;
+    color: #0f172a;
+    border-bottom: 1px solid #e2e8f0;
+}
+.mfc-toolstrip.light, .modern-light .mfc-toolstrip-item.mfc-active
+{
+    border-color: #0284c7;
+}
+.mfc-tooltip.light, .modern-light {
+    color: #ffffff;
+    background-color: #0f172a;
+    border: solid 1px #334155;
+}
+.mfc-treeview.light, .modern-light 
+{
+    color: #0f172a;
+    background-color: #ffffff;
+}
+.mfc-treeview.light, .modern-light .mfc-treenode.mfc-active > .mfc-treenode-header
+{
+    background-color: #f1f5f9;
+}
+.mfc-treeview.light, .modern-light .mfc-treenode.mfc-selected > .mfc-treenode-header
+{
+    color: #0284c7;
+}
+.mfc-windowhost.light, .modern-light
+{
+    background: #f8fafc;
+    border: solid 1px #cbd5e1;
+}
+.mfc-window.light, .modern-light
+{
+    color: #0f172a;
+    background: #ffffff;
+    border: solid 1px #cbd5e1;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+.mfc-window.light, .modern-light .mfc-header,
+.mfc-window.light, .modern-light .mfc-footer
+{
+    background-color: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.mfc-accordion.light, .modern-light, .mfc-calendar.light, .modern-light, .mfc-calendar-view.light, .modern-light, .mfc-checklistbox.light, .modern-light, .mfc-checklistpicker.light, .modern-light, .mfc-dialog.light, .modern-light, .mfc-listview.light, .modern-light, .mfc-menu-content.light, .modern-light, .mfc-picker.light, .modern-light, .mfc-picker-button.light, .modern-light, .mfc-tabcontrol.light, .modern-light, .mfc-tabstrip.light, .modern-light, .mfc-toolstrip.light, .modern-light, .mfc-tooltip.light, .modern-light, .mfc-treeview.light, .modern-light, .mfc-windowhost.light, .modern-light, .mfc-window.light, .modern-light { font-family: 'Segoe UI', Tahoma, Verdana, sans-serif; }

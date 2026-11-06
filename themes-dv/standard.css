@@ -1,0 +1,114 @@
+/* ========================================================
+   MINDFUSION FLAGSHIP STANDARD THEME: DATAVIEWS & PROPERTYGRID
+   Executive Midnight & Periwinkle (Inspiration Theme)
+   Primary: Deep Midnight Navy (#1e1b4b)
+   Accent: Signature Periwinkle (#5b5fc7 / #818cf8)
+   Surface: Pure White (#ffffff), Light Slate (#f8fafc), Slate Borders (#e2e8f0)
+   ======================================================== */
+
+.mfdv-grid.standard,
+.mfdv-grid {
+    background-color: #ffffff;
+    color: #0f172a;
+    border: 1px solid #e2e8f0;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    font-size: 13px;
+    border-radius: 6px;
+}
+
+.mfdv-grid.standard .mfdv-grid-header,
+.mfdv-grid.standard .mfdv-grid-scroll-wrapper div,
+.mfdv-grid .mfdv-grid-header,
+.mfdv-grid .mfdv-grid-scroll-wrapper div {
+    background-color: #f8fafc;
+    color: #1e1b4b; /* Midnight Navy */
+    font-weight: 600;
+}
+
+.mfdv-grid.standard .mfdv-grid-header div[data-column],
+.mfdv-grid .mfdv-grid-header div[data-column] {
+    padding: 10px 12px;
+    border-right: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+    letter-spacing: 0.02em;
+}
+
+.mfdv-grid.standard .mfdv-grid-data-table>div:nth-child(even):not(.mfdv-grid-group-row),
+.mfdv-grid .mfdv-grid-data-table>div:nth-child(even):not(.mfdv-grid-group-row) {
+    color: #0f172a;
+    background-color: #fafafa;
+}
+
+.mfdv-grid.standard .mfdv-grid-group-row,
+.mfdv-grid .mfdv-grid-group-row {
+    background-color: #eef2ff;
+    color: #4338ca;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.mfdv-grid.standard .mfdv-grid-data-table .mfdv-grid-cell,
+.mfdv-grid .mfdv-grid-data-table .mfdv-grid-cell {
+    padding: 8px 12px;
+    border-right: 1px solid #f1f5f9;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.mfdv-grid.standard .mfdv-grid-row-header,
+.mfdv-grid .mfdv-grid-row-header {
+    background-color: #f8fafc;
+    color: #64748b;
+    border-right: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.mfdv-grid.standard .mfdv-grid-row-header[data-selected],
+.mfdv-grid .mfdv-grid-row-header[data-selected] {
+    background-color: #5b5fc7;
+    color: #ffffff;
+}
+
+.mfdv-grid.standard .mfdv-grid-cell[data-selected],
+.mfdv-grid .mfdv-grid-cell[data-selected] {
+    background-color: #e0e7ff;
+    color: #1e1b4b;
+}
+
+/* Property Grid Styling */
+.mfdv-propertygrid.standard .mfdv-grid,
+.mfdv-propertygrid .mfdv-grid {
+    border: 1px solid #e2e8f0;
+    background-color: #ffffff;
+}
+
+.mfdv-propertygrid.standard .mfc-toolstrip-item.mfdv-sort-indicator-icon-asc,
+.mfdv-propertygrid .mfc-toolstrip-item.mfdv-sort-indicator-icon-asc {
+    background: url("icons/w_sort-az.png") no-repeat;
+}
+
+.mfdv-propertygrid.standard .mfc-toolstrip-item.mfdv-sort-indicator-icon-desc,
+.mfdv-propertygrid .mfc-toolstrip-item.mfdv-sort-indicator-icon-desc {
+    background: url("icons/w_sort-za.png") no-repeat;
+}
+
+.mfdv-propertygrid.standard .mfc-toolstrip-item.mfdv-group-indicator-icon-off,
+.mfdv-propertygrid .mfc-toolstrip-item.mfdv-group-indicator-icon-off {
+    background: url("icons/w_group.png") no-repeat;
+}
+
+.mfdv-propertygrid.standard .mfc-toolstrip-item.mfdv-group-indicator-icon-on,
+.mfdv-propertygrid .mfc-toolstrip-item.mfdv-group-indicator-icon-on {
+    background: url("icons/w_ungroup.png") no-repeat;
+}
+
+.mfdv-propertygrid.standard .mfdv-grid-data-table .mfdv-grid-cell,
+.mfdv-propertygrid .mfdv-grid-data-table .mfdv-grid-cell {
+    padding: 6px 10px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.mfdv-propertygrid.standard .mfdv-grid-data-table>div:nth-child(even):not(.mfdv-grid-group-row),
+.mfdv-propertygrid .mfdv-grid-data-table>div:nth-child(even):not(.mfdv-grid-group-row) {
+    background-color: #ffffff;
+}
