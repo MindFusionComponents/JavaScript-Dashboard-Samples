@@ -126,8 +126,6 @@ dash.addWidget(grid, 0, 8, 6, 4);
 mockSource.refresh();
 chartSource.refresh();
 
-MindFusion.Controls.ThemeManager.currentTheme = "dark";
-dash.theme = "dark";
 
 // Style application (Grid settings with ThemeManager support!)
 function applyStyles() {

@@ -132,7 +132,7 @@ document.addEventListener("DOMContentLoaded", async function () {
     // 4. Render Portfolio Grid
     const gridContainer = document.getElementById("portfolio-grid-container");
     const grid = new DataViews.Grid(gridContainer);
-    grid.theme = "standard";
+    grid.theme = "generic";
 
     const tableData = data.portfolio.map(p => ({
         company: p.company,
@@ -230,7 +230,7 @@ document.addEventListener("DOMContentLoaded", async function () {
     const calendarEl = document.getElementById("calendar-view");
     const calendar = new Scheduling.Calendar(calendarEl);
     calendar.currentView = Scheduling.CalendarView.List;
-    calendar.theme = "standard";
+    calendar.theme = "generic";
 
     // Span exactly 1 day per view: fits 100% width, no horizontal scrollbar, navigation arrows visible
     calendar.listSettings.cellUnits = Scheduling.TimeUnit.Day;

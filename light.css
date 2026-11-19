@@ -265,9 +265,8 @@
    ======================================================== */
 
 /* Base styling for all diagram nodes */
-.mfd-diagramnode.light,
-mfd-diagramnode.light,
-mfd-diagramnode {
+.light .mfd-diagramnode,
+.mfd-diagramnode.light {
     --stroke: #cbd5e1;
     --stroke-thickness: 1.5px;
     --font-name: 'Segoe UI', Tahoma, Verdana, sans-serif;
@@ -279,9 +278,8 @@ mfd-diagramnode {
 }
 
 /* ShapeNodes - Light Card Style */
-.mfd-shapenode.light,
-mfd-shapenode.light,
-mfd-shapenode {
+.light .mfd-shapenode,
+.mfd-shapenode.light {
     --brush: #ffffff;
     --stroke: #0284c7;
     --stroke-thickness: 1.5px;
@@ -291,9 +289,8 @@ mfd-shapenode {
 }
 
 /* ContainerNodes */
-.mfd-containernode.light,
-mfd-containernode.light,
-mfd-containernode {
+.light .mfd-containernode,
+.mfd-containernode.light {
     --brush: rgba(248, 250, 252, 0.85);
     --caption-brush: #e2e8f0;
     --stroke: #cbd5e1;
@@ -304,9 +301,8 @@ mfd-containernode {
 }
 
 /* TableNodes */
-.mfd-tablenode.light,
-mfd-tablenode.light,
-mfd-tablenode {
+.light .mfd-tablenode,
+.mfd-tablenode.light {
     --brush: #ffffff;
     --caption-brush: #f1f5f9;
     --stroke: #cbd5e1;
@@ -319,9 +315,8 @@ mfd-tablenode {
 }
 
 /* ControlNode wrapper & content */
-.mfd-controlnode.light,
-mfd-controlnode.light,
-mfd-controlnode {
+.light .mfd-controlnode,
+.mfd-controlnode.light {
     background-color: #ffffff;
     color: #0f172a;
     border: 1px solid #cbd5e1;
@@ -330,9 +325,8 @@ mfd-controlnode {
     font-family: 'Segoe UI', Tahoma, Verdana, 'sans-serif';
 }
 
-.mfd-controlnode.light button,
-mfd-controlnode.light button,
-mfd-controlnode button {
+.light .mfd-controlnode button,
+.mfd-controlnode.light button {
     background-color: #0284c7;
     color: #ffffff;
     border: none;
@@ -344,42 +338,61 @@ mfd-controlnode button {
     margin-top: 4px;
 }
 
-.mfd-controlnode.light button:hover,
-mfd-controlnode.light button:hover,
-mfd-controlnode button:hover {
+.light .mfd-controlnode button:hover,
+.mfd-controlnode.light button:hover {
     background-color: #0ea5e9;
 }
 
 /* FreeFormNodes */
-.mfd-freeformnode.light,
-mfd-freeformnode.light,
-mfd-freeformnode {
+.light .mfd-freeformnode,
+.mfd-freeformnode.light {
     --brush: #ffffff;
     --stroke: #0284c7;
     --stroke-thickness: 1.5px;
 }
 
 /* Diagram Links / Connectors */
-.mfd-diagramlink.light,
-mfd-diagramlink.light,
-mfd-diagramlink {
+.light .mfd-diagramlink,
+.mfd-diagramlink.light {
     --stroke: #0284c7;
     --stroke-thickness: 2px;
     --text-color: #0f172a;
 }
 
 /* Selection & Focus Highlight */
-.mfd-diagramitem.light,
-mfd-diagramitem.light,
-mfd-diagramitem {
+.light .mfd-diagramitem,
+.mfd-diagramitem.light {
     --brush: #ffffff;
     --selected-stroke: #0284c7;
     --selected-brush: rgba(2, 132, 199, 0.2);
 }
 
 /* properties for the diagram */
-.mfd-diagram.light,
-mfd-diagram.light,
-mfd-diagram {
+.light .mfd-diagram,
+.mfd-diagram.light {
     --back-brush: #f8fafc;
+}
+
+/* Palette styling */
+.light .mfd-palette,
+.mfd-palette.light,
+.light #palette,
+#diag_p.light #palette {
+    --mfd-palette-text-color: #0f172a;
+    --mfd-palette-back-color: #ffffff;
+    --text-color: #0f172a;
+    color: #0f172a;
+    background-color: #ffffff;
+}
+
+/* ItemListView & NodeListView styling */
+.light .mfd-itemlistview,
+.mfd-itemlistview.light,
+.light .mfd-nodelistview,
+.mfd-nodelistview.light {
+    --mfd-listview-text-color: #0f172a;
+    --mfd-listview-back-color: #ffffff;
+    --text-color: #0f172a;
+    color: #0f172a;
+    background-color: #ffffff;
 }

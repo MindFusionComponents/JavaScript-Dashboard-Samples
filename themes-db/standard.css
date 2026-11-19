@@ -115,7 +115,7 @@
 
 .mfb-dashboard.standard .mfb-kpi-widget-trend-up .mfb-kpi-change:after,
 .mfb-dashboard .mfb-kpi-widget-trend-up .mfb-kpi-change:after {
-    content: " ▲";
+    content: " РІвЂ“Р†";
     font-size: 9px;
 }
 
@@ -126,7 +126,7 @@
 
 .mfb-dashboard.standard .mfb-kpi-widget-trend-down .mfb-kpi-change:after,
 .mfb-dashboard .mfb-kpi-widget-trend-down .mfb-kpi-change:after {
-    content: " ▼";
+    content: " РІвЂ“С";
     font-size: 9px;
 }
 

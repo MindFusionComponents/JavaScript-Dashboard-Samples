@@ -4,9 +4,14 @@
 
 /* Base Dashboard and Page Container Theme (Variables inherit down to all canvases) */
 .dark,
-#dashboard,
-#chart_p,
-.mfb-dashboard.dark {
+.dark#dashboard,
+.dark#chart_p,
+.dark #dashboard,
+.dark #chart_p,
+.mfb-dashboard.dark,
+.dark.mfb-dashboard,
+.dark .mfc-chart,
+.mfc-chart.dark {
     --mfc-background: #1e293b;
     --mfc-plot-background: #1e293b;
     --mfc-axis-stroke: #475569;
@@ -63,8 +68,9 @@
 .mfc-radar-chart.dark,
 .dark .mfc-scatter-chart,
 .mfc-scatter-chart.dark,
-#lineChart,
-#radarChart {
+.dark #lineChart,
+.dark #radarChart,
+.dark #barChart {
     --mfc-common-series-stroke-thickness-0: 5px;
     --mfc-common-series-stroke-thickness-1: 5px;
     --mfc-common-series-stroke-thickness-2: 5px;
@@ -81,7 +87,7 @@
 /* Area charts need semi-transparent fills */
 .dark .mfc-area-chart,
 .mfc-area-chart.dark,
-#areaChart {
+.dark #areaChart {
     --mfc-common-series-fill-0: rgba(2, 132, 199, 0.75);
     --mfc-common-series-fill-1: rgba(13, 148, 136, 0.75);
     --mfc-common-series-fill-2: rgba(16, 185, 129, 0.75);
@@ -92,7 +98,7 @@
 /* Candlestick charts - High contrast visible wicks */
 .dark .mfc-candlestick-chart,
 .mfc-candlestick-chart.dark,
-#candlestickChart {
+.dark #candlestickChart {
     --mfc-candlestick-rising-brush: #10b981;
     --mfc-candlestick-falling-brush: #ef4444;
     --mfc-candlestick-stroke: #38bdf8;
@@ -116,9 +122,9 @@
 .mfc-funnel-chart.dark,
 .dark .mfc-tower-chart,
 .mfc-tower-chart.dark,
-#pieChart,
-#funnelChart,
-#towerChart {
+.dark #pieChart,
+.dark #funnelChart,
+.dark #towerChart {
     --mfc-series-fill-0-0: #0284c7;
     --mfc-series-fill-0-1: #0d9488;
     --mfc-series-fill-0-2: #10b981;
@@ -195,7 +201,7 @@
     .mfg-oval-gauge.dark,
     .mfb-dashboard.dark .mfg-linear-gauge,
     .mfb-dashboard.dark .mfg-oval-gauge {
-         --mfg-gauge-stroke: #334155;
+        --mfg-gauge-stroke: #334155;
         --mfg-gauge-stroke-thickness: 1;
         --mfg-gauge-scale-background: #818cf8;
         --mfg-gauge-scale-stroke: #334155;
@@ -240,9 +246,8 @@
    ======================================================== */
 
 /* Base styling for all diagram nodes */
-.mfd-diagramnode.dark,
-mfd-diagramnode.dark,
-mfd-diagramnode {
+.dark .mfd-diagramnode,
+.mfd-diagramnode.dark {
     --stroke: #334155;
     --stroke-thickness: 1.5px;
     --font-name: 'Segoe UI', Tahoma, Verdana, sans-serif;
@@ -254,10 +259,9 @@ mfd-diagramnode {
 }
 
 /* ShapeNodes - Elevated Card Style (#243044 matching scheduling forms) */
-.mfd-shapenode.dark,
-mfd-shapenode.dark,
-mfd-shapenode {
-    --brush: #243044;
+.dark .mfd-shapenode,
+.mfd-shapenode.dark {
+    --brush: #323d50;
     --stroke: #38bdf8;
     --stroke-thickness: 1.5px;
     --text-color: #f8fafc;      
@@ -266,10 +270,9 @@ mfd-shapenode {
 }
 
 /* ContainerNodes */
-.mfd-containernode.dark,
-mfd-containernode.dark,
-mfd-containernode {
-    --brush: rgba(36, 48, 68, 0.8);
+.dark .mfd-containernode,
+.mfd-containernode.dark {
+    --brush: rgba(50, 61, 80, 0.8);
     --caption-brush: #0f172a;
     --stroke: #334155;
     --stroke-thickness: 1.5px;
@@ -279,25 +282,22 @@ mfd-containernode {
 }
 
 /* TableNodes */
-.mfd-tablenode.dark,
-mfd-tablenode.dark,
-mfd-tablenode {
+.dark .mfd-tablenode,
+.mfd-tablenode.dark {
     --brush: #243044;
     --caption-brush: #0f172a;
-    --stroke: #334155;
+    --stroke: #495668;
     --stroke-thickness: 1px;
     --text-color: #f8fafc;
-    --vertical-border-stroke: #334155;
-    --horizontal-border-stroke: #334155;
+    --vertical-border-stroke: #495668;
+    --horizontal-border-stroke: #495668;
     --selected-brush: rgba(219, 39, 119, 0.35);
     --selected-stroke: #f472b6;
 }
 
 /* ControlNode wrapper & content */
-.mfd-controlnode.dark,
-mfd-controlnode.dark,
-mfd-controlnode,
-.mfd-controlnode {
+.dark .mfd-controlnode,
+.mfd-controlnode.dark {
     background-color: #243044;
     color: #f8fafc;
     border: 1px solid #334155;
@@ -305,10 +305,8 @@ mfd-controlnode,
     padding: 8px;
     font-family: 'Segoe UI', Tahoma, Verdana, 'sans-serif';
 }
-.mfd-controlnode.dark button,
-mfd-controlnode.dark button,
-mfd-controlnode button,
-.mfd-controlnode button {
+.dark .mfd-controlnode button,
+.mfd-controlnode.dark button {
     background-color: #0284c7;
     color: #f8fafc;
     border: none;
@@ -319,44 +317,62 @@ mfd-controlnode button,
     cursor: pointer;
     margin-top: 4px;
 }
-.mfd-controlnode.dark button:hover,
-mfd-controlnode.dark button:hover,
-mfd-controlnode button:hover,
-.mfd-controlnode button:hover {
+.dark .mfd-controlnode button:hover,
+.mfd-controlnode.dark button:hover {
     background-color: #38bdf8;
 }
 
 /* FreeFormNodes */
-.mfd-freeformnode.dark,
-mfd-freeformnode.dark,
-mfd-freeformnode {
-    --brush: #243044;
+.dark .mfd-freeformnode,
+.mfd-freeformnode.dark {
+    --brush: #323d50;
     --stroke: #0284c7;
     --stroke-thickness: 1.5px;
 }
 
 /* Diagram Links / Connectors */
-.mfd-diagramlink.dark,
-mfd-diagramlink.dark,
-mfd-diagramlink {
+.dark .mfd-diagramlink,
+.mfd-diagramlink.dark {
     --stroke: #0284c7;
     --stroke-thickness: 2px;
     --text-color: #f8fafc;
 }
 
 /* Selection & Focus Highlight */
-.mfd-diagramitem.dark,
-mfd-diagramitem.dark,
-mfd-diagramitem {
+.dark .mfd-diagramitem,
+.mfd-diagramitem.dark {
     --selected-stroke: #f472b6;
     --selected-brush: rgba(219, 39, 119, 0.35);
 }
 
 /* properties for the diagram */
-.mfd-diagram.dark,
-mfd-diagram.dark,
-mfd-diagram {
-    --back-brush: #0f172a;
+.dark .mfd-diagram,
+.mfd-diagram.dark {
+    --back-brush: #0f172a;    
+}
+
+/* Palette styling */
+.dark .mfd-palette,
+.mfd-palette.dark,
+.dark #palette,
+#diag_p.dark #palette {
+    --mfd-palette-text-color: #f8fafc;
+    --mfd-palette-back-color: #1e293b;
+    --text-color: #f8fafc;
+    color: #f8fafc;
+    background-color: #1e293b;
+}
+
+/* ItemListView & NodeListView styling */
+.dark .mfd-itemlistview,
+.mfd-itemlistview.dark,
+.dark .mfd-nodelistview,
+.mfd-nodelistview.dark {
+    --mfd-listview-text-color: #f8fafc;
+    --mfd-listview-back-color: #1e293b;
+    --text-color: #f8fafc;
+    color: #f8fafc;
+    background-color: #1e293b;
 }
 
 

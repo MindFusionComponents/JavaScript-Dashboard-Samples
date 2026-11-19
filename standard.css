@@ -10,12 +10,15 @@
    Charting Styles: Base Standard Theme
    -------------------------------------------------------- */
 
+.standard .mfc-chart,
 .mfc-chart.standard,
-.mfc-chart,
 .standard,
-#dashboard,
-#chart_p,
-.mfb-dashboard.standard {
+.standard#dashboard,
+.standard#chart_p,
+.standard #dashboard,
+.standard #chart_p,
+.mfb-dashboard.standard,
+.standard.mfb-dashboard {
     --mfc-background: #ffffff;
     --mfc-plot-background: #ffffff;
     --mfc-title-font-name: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -72,16 +75,16 @@
 /* Specific Chart Type Overrides for Standard Theme */
 
 /* Line, Radar, Scatter, Step - Bold 3.5px Strokes */
+.standard .mfc-line-chart,
 .mfc-line-chart.standard,
-.mfc-line-chart,
+.standard .mfc-radar-chart,
 .mfc-radar-chart.standard,
-.mfc-radar-chart,
+.standard .mfc-scatter-chart,
 .mfc-scatter-chart.standard,
-.mfc-scatter-chart,
+.standard .mfc-step-chart,
 .mfc-step-chart.standard,
-.mfc-step-chart,
-#lineChart,
-#radarChart {
+.standard #lineChart,
+.standard #radarChart {
     --mfc-common-series-stroke-thickness-0: 3.5;
     --mfc-common-series-stroke-thickness-1: 3.5;
     --mfc-common-series-stroke-thickness-2: 3.5;
@@ -96,9 +99,9 @@
 }
 
 /* Area charts - Two strongest luminous periwinkles with saturated non-muddy overlapping */
+.standard .mfc-area-chart,
 .mfc-area-chart.standard,
-.mfc-area-chart,
-#areaChart {
+.standard #areaChart {
     --mfc-common-series-fill-0: rgba(138, 142, 232, 0.40); /* Signature Strong Periwinkle */
     --mfc-common-series-fill-1: rgba(79, 193, 181, 0.38); /* Secondary Strong Periwinkle */
     --mfc-common-series-fill-2: rgba(245, 185, 74, 0.35); /* Warm Gold */
@@ -114,20 +117,21 @@
 }
 
 /* Bar charts - Crisp white separation outlines */
+.standard .mfc-bar-chart,
 .mfc-bar-chart.standard,
-.mfc-bar-chart,
-#barChart {
-    --mfc-common-series-stroke-0: #ffffff;
-    --mfc-common-series-stroke-1: #ffffff;
-    --mfc-common-series-stroke-2: #ffffff;
-    --mfc-common-series-stroke-thickness-0: 1.5;
+.standard #barChart {
+    --mfc-common-series-stroke-0: #8A8EE8; /* Saturated deep periwinkle outline */
+    --mfc-common-series-stroke-1: #4FC1B5; /* Saturated vivid periwinkle outline */
+    --mfc-common-series-stroke-2: #F5B94A; /* Saturated soft iris outline */
+    --mfc-common-series-stroke-thickness-0: 1.2;
+    --mfc-common-series-stroke-thickness-1: 1.2;
+    --mfc-common-series-stroke-thickness-2: 1.2;
 }
 
 /* Candlestick charts - High contrast Emerald/Coral with Midnight wicks */
 .standard .mfc-candlestick-chart,
 .mfc-candlestick-chart.standard,
-.mfc-candlestick-chart,
-#candlestickChart {
+.standard #candlestickChart {
     --mfc-candlestick-rising-brush: #4FB88A;
     --mfc-candlestick-falling-brush: #EA6B64;
     --mfc-candlestick-stroke: #1E1B4B;
@@ -143,12 +147,12 @@
 }
 
 /* Segmented charts (Pie, Tower) */
+.standard .mfc-pie-chart,
 .mfc-pie-chart.standard,
-.mfc-pie-chart,
+.standard .mfc-tower-chart,
 .mfc-tower-chart.standard,
-.mfc-tower-chart,
-#pieChart,
-#towerChart {
+.standard #pieChart,
+.standard #towerChart {
     --mfc-series-fill-0-0: #C58FD6; /* Orchid / Violet */
     --mfc-series-fill-0-1: #8A8EE8; /* Primary Periwinkle */
     --mfc-series-fill-0-2: #6DB5EE; /* Sky Blue */
@@ -170,9 +174,9 @@
 }
 
 /* Funnel charts - Progression from deep periwinkle to pale lavender with contrasting muted teal stage */
+.standard .mfc-funnel-chart,
 .mfc-funnel-chart.standard,
-.mfc-funnel-chart,
-#funnelChart {
+.standard #funnelChart {
     --mfc-series-fill-0-0: #C58FD6; /* Orchid / Violet */
     --mfc-series-fill-0-1: #8A8EE8; /* Primary Periwinkle */
     --mfc-series-fill-0-2: #6DB5EE; /* Sky Blue */
@@ -398,9 +402,8 @@
    ======================================================== */
 
 /* Base styling for all diagram nodes */
-.mfd-diagramnode.standard,
-mfd-diagramnode.standard,
-mfd-diagramnode {
+.standard .mfd-diagramnode,
+.mfd-diagramnode.standard {
     --stroke: #e2e8f0;
     --stroke-thickness: 1.5px;
     --font-name: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -412,9 +415,8 @@ mfd-diagramnode {
 }
 
 /* ShapeNodes - Elevated Clean Card Style */
-.mfd-shapenode.standard,
-mfd-shapenode.standard,
-mfd-shapenode {
+.standard .mfd-shapenode,
+.mfd-shapenode.standard {
     --brush: #ffffff;
     --stroke: #8A8EE8;
     --stroke-thickness: 1.5px;
@@ -424,9 +426,8 @@ mfd-shapenode {
 }
 
 /* ContainerNodes */
-.mfd-containernode.standard,
-mfd-containernode.standard,
-mfd-containernode {
+.standard .mfd-containernode,
+.mfd-containernode.standard {
     --brush: rgba(248, 250, 252, 0.85);
     --caption-brush: #C9CBF5;
     --stroke: #e2e8f0;
@@ -437,9 +438,8 @@ mfd-containernode {
 }
 
 /* TableNodes */
-.mfd-tablenode.standard,
-mfd-tablenode.standard,
-mfd-tablenode {
+.standard .mfd-tablenode,
+.mfd-tablenode.standard {
     --brush: #ffffff;
     --caption-brush: #C9CBF5;
     --stroke: #e2e8f0;
@@ -452,10 +452,8 @@ mfd-tablenode {
 }
 
 /* ControlNode wrapper & content */
-.mfd-controlnode.standard,
-mfd-controlnode.standard,
-mfd-controlnode,
-.mfd-controlnode {
+.standard .mfd-controlnode,
+.mfd-controlnode.standard {
     background-color: #ffffff;
     color: #0f172a;
     border: 1px solid #e2e8f0;
@@ -464,10 +462,8 @@ mfd-controlnode,
     font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
-.mfd-controlnode.standard button,
-mfd-controlnode.standard button,
-mfd-controlnode button,
-.mfd-controlnode button {
+.standard .mfd-controlnode button,
+.mfd-controlnode.standard button {
     background-color: #8A8EE8;
     color: #ffffff;
     border: none;
@@ -479,43 +475,61 @@ mfd-controlnode button,
     margin-top: 4px;
 }
 
-.mfd-controlnode.standard button:hover,
-mfd-controlnode.standard button:hover,
-mfd-controlnode button:hover,
-.mfd-controlnode button:hover {
+.standard .mfd-controlnode button:hover,
+.mfd-controlnode.standard button:hover {
     background-color: #797ee0;
 }
 
 /* FreeFormNodes */
-.mfd-freeformnode.standard,
-mfd-freeformnode.standard,
-mfd-freeformnode {
+.standard .mfd-freeformnode,
+.mfd-freeformnode.standard {
     --brush: #ffffff;
     --stroke: #8A8EE8;
     --stroke-thickness: 1.5px;
 }
 
 /* Diagram Links / Connectors */
-.mfd-diagramlink.standard,
-mfd-diagramlink.standard,
-mfd-diagramlink {
+.standard .mfd-diagramlink,
+.mfd-diagramlink.standard {
     --stroke: #8A8EE8;
     --stroke-thickness: 2px;
     --text-color: #0f172a;
 }
 
 /* Selection & Focus Highlight */
-.mfd-diagramitem.standard,
-mfd-diagramitem.standard,
-mfd-diagramitem {
+.standard .mfd-diagramitem,
+.mfd-diagramitem.standard {
     --brush: #ffffff;
     --selected-stroke: #8A8EE8;
     --selected-brush: rgba(138, 142, 232, 0.2);
 }
 
 /* Properties for the diagram background canvas */
-.mfd-diagram.standard,
-mfd-diagram.standard,
-mfd-diagram {
+.standard .mfd-diagram,
+.mfd-diagram.standard {
     --back-brush: #f1f5f9;
+}
+
+/* Palette styling */
+.standard .mfd-palette,
+.mfd-palette.standard,
+.standard #palette,
+#diag_p.standard #palette {
+    --mfd-palette-text-color: #0f172a;
+    --mfd-palette-back-color: #ffffff;
+    --text-color: #0f172a;
+    color: #0f172a;
+    background-color: #ffffff;
+}
+
+/* ItemListView & NodeListView styling */
+.standard .mfd-itemlistview,
+.mfd-itemlistview.standard,
+.standard .mfd-nodelistview,
+.mfd-nodelistview.standard {
+    --mfd-listview-text-color: #0f172a;
+    --mfd-listview-back-color: #ffffff;
+    --text-color: #0f172a;
+    color: #0f172a;
+    background-color: #ffffff;
 }

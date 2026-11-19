@@ -108,7 +108,7 @@
 }
 
 .mfb-dashboard.light .mfb-kpi-widget-trend-up .mfb-kpi-change:before {
-    content: "⬆ ";
+    content: "РІВ¬вЂ  ";
 }
 
 .mfb-dashboard.light .mfb-kpi-widget-trend-down .mfb-kpi-change {
@@ -116,5 +116,5 @@
 }
 
 .mfb-dashboard.light .mfb-kpi-widget-trend-down .mfb-kpi-change:before {
-    content: "⬇ ";
+    content: "РІВ¬вЂЎ ";
 }
