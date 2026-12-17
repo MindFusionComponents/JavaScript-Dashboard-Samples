@@ -22,6 +22,12 @@
   <i>Seamlessly integrate <b>virtualized data grids</b>, <b>interactive multi-series charts</b>, <b>live telemetry gauges</b>, and <b>interactive diagrams</b> into unified, real-time analytics consoles — with zero backend dependencies, rendering datasets of 10,000+ rows smoothly at 60fps.</i>
 </p>
 
+<p align="center">
+      <a href="https://mindfusion.dev/javascript-demo.html?sample=ExecutiveBI">
+      <img src="https://img.shields.io/badge/🌐_Live_Demo-Launch_Interactive_Showcase-brightgreen?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Live Demo" />
+      </a>
+  </p>
+
 ---
 
 ## Quick Start
