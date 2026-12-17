@@ -1,0 +1,23 @@
+{
+  "name": "javascript-dashboard-samples",
+  "version": "1.0.0",
+  "description": "MindFusion JavaScript Dashboard Samples",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "npx http-server src --open"
+  },
+  "keywords": [
+    "mindfusion",
+    "dashboards",
+    "javascript",
+    "dataviz",
+    "charts",
+    "grid",
+    "gauges"
+  ],
+  "author": "MindFusion",
+  "license": "Commercial",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

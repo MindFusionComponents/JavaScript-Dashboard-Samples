@@ -1,0 +1,259 @@
+/* ========================================================
+   MINDFUSION CHRISTMAS NIGHT THEME
+   Santa's Operations Dashboard Control Room
+   Canvas: Arctic Midnight (#070d1e)
+   Widgets: Deep Navy Glass (#0e1832) with subtle frost borders
+   Accents: Crimson Red (#ef4444), Holly Green (#22c55e), Star Gold (#fbbf24)
+   ======================================================== */
+
+.christmas-night,
+.christmas-night#dashboard,
+.christmas-night #dashboard,
+.mfb-dashboard.christmas-night,
+.christmas-night.mfb-dashboard {
+    --mfc-background: #070d1e;
+    --mfc-plot-background: #0e1832;
+    --mfc-title-font-name: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --mfc-title-font-size: 15px;
+    --mfc-title-font-style: 700;
+    --mfc-title-brush: #f8fafc;
+    --mfc-subtitle-brush: #94a3b8;
+    --mfc-axis-labels-brush: #cbd5e1;
+    --mfc-axis-title-brush: #f8fafc;
+    --mfc-data-labels-brush: #ffffff;
+    --mfc-data-labels-background: #1e293b;
+    --mfc-callout-stroke: #ef4444;
+    --mfc-legend-background: #0e1832;
+    --mfc-legend-border-stroke: #1e293b;
+    --mfc-legend-title-brush: #f8fafc;
+    --mfc-plot-border-stroke: #1e293b;
+    --mfc-axis-stroke: #475569;
+    --mfc-grid-line-color: #1e293b;
+    --mfc-grid-color1: #0e1832;
+    --mfc-grid-color2: #070d1e;
+    --mfc-grid-color-1: #0e1832;
+    --mfc-grid-color-2: #070d1e;
+
+    /* Theme Series Colors */
+    --mfc-series-0: #ef4444;
+    --mfc-series-1: #22c55e;
+    --mfc-series-2: #fbbf24;
+    --mfc-series-3: #38bdf8;
+    --mfc-series-4: #c084fc;
+
+    background-color: #070d1e !important;
+}
+
+/* Dashboard Widget Containers in Christmas Night */
+.mfb-dashboard.christmas-night .mfb-widget-container,
+.christmas-night .mfb-widget-container,
+.mfb-dashboard.christmas-night .mfb-widget-container-full,
+.christmas-night .mfb-widget-container-full {
+    background-color: #0e1832 !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45) !important;
+    color: #f8fafc !important;
+}
+
+/* All widgets dark background */
+.mfb-dashboard.christmas-night .mfb-gauge-widget,
+.christmas-night .mfb-gauge-widget,
+.mfb-dashboard.christmas-night .mfg-linear-gauge,
+.christmas-night .mfg-linear-gauge,
+.mfb-dashboard.christmas-night .mfg-oval-gauge,
+.christmas-night .mfg-oval-gauge,
+.mfb-dashboard.christmas-night .mfb-chart-widget,
+.christmas-night .mfb-chart-widget {
+    background-color: #0e1832 !important;
+}
+
+.mfb-dashboard.christmas-night svg,
+.christmas-night svg {
+    background-color: transparent !important;
+}
+
+/* Hide gray diagram scrollers completely */
+.christmas-night .mfb-diagram-widget div[style*="#eee"],
+.christmas-night .mfb-diagram-widget div[style*="rgb(238, 238, 238)"],
+.mfb-dashboard.christmas-night .mfb-diagram-widget div[style*="#eee"],
+.mfb-dashboard.christmas-night .mfb-diagram-widget div[style*="rgb(238, 238, 238)"] {
+    display: none !important;
+    background-color: transparent !important;
+    width: 0 !important;
+    height: 0 !important;
+}
+
+/* KPI Widgets */
+.mfb-dashboard.christmas-night .mfb-kpi-widget,
+.christmas-night .mfb-kpi-widget {
+    background-color: #0e1832 !important;
+    color: #f8fafc !important;
+    padding: 16px 20px !important;
+    box-sizing: border-box !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+}
+
+.mfb-dashboard.christmas-night .mfb-kpi-widget .mfb-kpi-header,
+.christmas-night .mfb-kpi-widget .mfb-kpi-header {
+    color: #94a3b8 !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    margin: 0 0 6px 0 !important;
+}
+
+.mfb-dashboard.christmas-night .mfb-kpi-widget .mfb-kpi-value,
+.christmas-night .mfb-kpi-widget .mfb-kpi-value {
+    color: #fbbf24 !important; /* Star Gold */
+    font-size: 32px !important;
+    font-weight: 800 !important;
+    line-height: 1.1 !important;
+    margin: 0 !important;
+    text-shadow: 0 0 20px rgba(251, 191, 36, 0.35) !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, monospace !important;
+}
+
+/* ========================================================
+   FUNNEL CHART MULTI-COLOR PALETTE
+   ======================================================== */
+.christmas-night .mfc-funnel-chart,
+.mfc-funnel-chart.christmas-night,
+.christmas-night #funnelChart {
+    --mfc-series-fill-0-0: #38bdf8; /* Arctic Cyan (Letters Received) */
+    --mfc-series-fill-0-1: #fbbf24; /* Star Gold (Wishes Approved) */
+    --mfc-series-fill-0-2: #22c55e; /* Holly Green (Toys Built) */
+    --mfc-series-fill-0-3: #c084fc; /* Lavender Berry (Gifts Wrapped) */
+    --mfc-series-fill-0-4: #ef4444; /* Santa Crimson (Sleigh Loaded) */
+
+    --mfc-series-stroke-0-0: #ffffff;
+    --mfc-series-stroke-0-1: #ffffff;
+    --mfc-series-stroke-0-2: #ffffff;
+    --mfc-series-stroke-0-3: #ffffff;
+    --mfc-series-stroke-0-4: #ffffff;
+
+    --mfc-series-stroke-thickness-0-0: 2;
+    --mfc-series-stroke-thickness-0-1: 2;
+    --mfc-series-stroke-thickness-0-2: 2;
+    --mfc-series-stroke-thickness-0-3: 2;
+    --mfc-series-stroke-thickness-0-4: 2;
+}
+
+/* ========================================================
+   LINE CHART VIBRANT CRIMSON CURVE & GOLDEN ACCENTS
+   ======================================================== */
+.christmas-night .mfc-line-chart,
+.mfc-line-chart.christmas-night,
+.christmas-night #lineLetters {
+    --mfc-common-series-stroke-0: #ef4444; /* Glowing Santa Crimson Curve */
+    --mfc-common-series-stroke-thickness-0: 4;
+    --mfc-common-series-fill-0: rgba(239, 68, 68, 0.25);
+    --mfc-data-labels-brush: #fbbf24;      /* Star Gold labels */
+    --mfc-highlight-stroke: #fbbf24;
+}
+
+/* ========================================================
+   GAUGE STYLING (Speedometer & Reindeer Energy)
+   ======================================================== */
+.christmas-night .mfg-linear-gauge,
+.christmas-night .mfg-oval-gauge,
+.christmas-night .mfc-gauge,
+.mfb-dashboard.christmas-night .mfg-linear-gauge,
+.mfb-dashboard.christmas-night .mfg-oval-gauge {
+    --mfg-gauge-background: #0e1832 !important;
+    --mfc-gauge-background: #0e1832 !important;
+    --mfg-gauge-stroke: #1e293b !important;
+    --mfg-gauge-stroke-thickness: 1 !important;
+    --mfg-gauge-scale-background: #101a36 !important;
+    --mfc-gauge-scale-background: #101a36 !important;
+    --mfg-gauge-scale-stroke: #38bdf8 !important;
+    --mfc-gauge-scale-stroke: #38bdf8 !important;
+    --mfg-gauge-scale-stroke-thickness: 2 !important;
+    --mfc-gauge-scale-stroke-thickness: 2 !important;
+    --mfg-gauge-pointer-background: #ef4444 !important;
+    --mfc-gauge-pointer-background: #ef4444 !important;
+    --mfg-gauge-pointer-stroke: #fbbf24 !important;
+    --mfc-gauge-pointer-stroke: #fbbf24 !important;
+    --mfg-gauge-pointer-stroke-thickness: 1.5 !important;
+    --mfg-gauge-tick-background: #fbbf24 !important;
+    --mfc-gauge-tick-background: #fbbf24 !important;
+    --mfg-gauge-font-name: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    --mfg-gauge-font-size: 14 !important;
+    --mfg-gauge-font-style: bold !important;
+}
+
+/* ========================================================
+   DATA GRID ALTERNATING ROW COLORS & STYLING
+   ======================================================== */
+.christmas-night mindfusion-grid,
+.christmas-night .mfdv-grid {
+    background-color: #0e1832 !important;
+    color: #f8fafc !important;
+    border: none !important;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.christmas-night .mfdv-grid-header {
+    background-color: #162447 !important;
+    color: #f8fafc !important;
+    font-weight: 700 !important;
+    border-bottom: 2px solid #ef4444 !important;
+}
+
+/* Alternating rows */
+.christmas-night .mfdv-grid-data-table > div:nth-child(odd),
+.mfb-dashboard.christmas-night .mfdv-grid-data-table > div:nth-child(odd) {
+    background-color: #0e1832 !important;
+}
+
+.christmas-night .mfdv-grid-data-table > div:nth-child(even),
+.mfb-dashboard.christmas-night .mfdv-grid-data-table > div:nth-child(even) {
+    background-color: #162447 !important; /* Alternating lighter festive navy */
+}
+
+.christmas-night .mfdv-grid-data-table > div:hover,
+.mfb-dashboard.christmas-night .mfdv-grid-data-table > div:hover {
+    background-color: #1e3a5f !important; /* Interactive hover glow */
+}
+
+.christmas-night .mfdv-grid-cell,
+.mfb-dashboard.christmas-night .mfdv-grid-cell {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.03) !important;
+    color: #e2e8f0 !important;
+}
+
+.christmas-night .mfdv-grid-row-header,
+.mfb-dashboard.christmas-night .mfdv-grid-row-header {
+    background-color: #101c3d !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Status Badges */
+.badge-nice {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 700;
+    background-color: rgba(34, 197, 94, 0.2);
+    color: #4ade80;
+    border: 1px solid #22c55e;
+}
+
+.badge-naughty {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 700;
+    background-color: rgba(239, 68, 68, 0.2);
+    color: #f87171;
+    border: 1px solid #ef4444;
+}

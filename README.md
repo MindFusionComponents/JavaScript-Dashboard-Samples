@@ -1,136 +1,151 @@
 # JavaScript Dashboard Samples — MindFusion JsPack
 
-[![MindFusion JsPack](https://img.shields.io/badge/MindFusion-JsPack-blue.svg)](https://mindfusion.dev/javascript-pack.html)
-[![JavaScript](https://img.shields.io/badge/Language-Pure%20JavaScript-yellow.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![License](https://img.shields.io/badge/License-MindFusion%20Trial%20%2F%20Commercial-brightgreen.svg)](https://mindfusion.eu/buy-javascript-pack.html)
+<p align="center">
+  <a href="https://mindfusion.dev/javascript-pack.html">
+    <img src="https://img.shields.io/badge/MindFusion-JsPack-blue.svg" alt="MindFusion JsPack" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img src="https://img.shields.io/badge/Language-Pure%20JavaScript-yellow.svg" alt="JavaScript" />
+  </a>
+  <a href="https://mindfusion.eu/buy-javascript-pack.html">
+    <img src="https://img.shields.io/badge/License-MindFusion%20Trial%20%2F%20Commercial-brightgreen.svg" alt="License" />
+  </a>
+  <a href="https://www.npmjs.com/package/@mindfusion/pack">
+    <img src="https://img.shields.io/badge/npm-@mindfusion/pack-red.svg" alt="npm" />
+  </a>
+</p>
 
-A curated collection of modern, high-performance web dashboard samples built with pure client-side JavaScript using the **[MindFusion JavaScript Pack (JsPack)](https://mindfusion.eu/javascript-pack.html)**.
+<p align="center">
+  A collection of modern, enterprise-grade web dashboards built with pure client-side JavaScript using the <b><a href="https://mindfusion.dev/javascript-pack.html">MindFusion JavaScript Pack</a></b>.
+</p>
 
-This repository demonstrates how to integrate **virtualized data grids**, **interactive data charts**, **executive KPI gauges**, and **diagramming controls** into unified, real-time analytics consoles. All samples run entirely in the browser with **zero backend dependencies**, rendering datasets of 10,000+ rows smoothly at 60fps.
+<p align="center">
+  <a href="https://mindfusion.dev/javascript-demo.html?sample=ExecutiveBI">
+    <img src="src/assets/screenshots/Dashboards/ExecutiveBI.png" width="900" alt="Executive Summary Business Intelligence Dashboard" style="border-radius: 12px; box-shadow: 0 12px 40px rgba(0,0,0,0.15);" />
+  </a>
+</p>
 
-
-![MindFusion Dashboard](https://mindfusion.dev/samples/javascript/dashboard_javascript.jpeg)
-
----
-
-## 📊 Dashboard Samples Catalog
-
-| Sample | Category | Key Components | Highlights |
-| :--- | :--- | :--- | :--- |
-| **[Operations Dashboard](#1-operations--inventory-dashboard)** | Supply Chain / Inventory | DataViews (Grid), Charting (BarChart), Gauges (OvalGauge) | 10,000 live rows, multi-column sorting, inplace editing, category valuation chart, live fulfillment gauge 
-
----
-
-## 🌟 Featured Sample: Operations Dashboard
-
-The **Operations Dashboard** (`OperationsDashboard.html`) demonstrates an executive command center for inventory management, warehouse stock levels, and order fulfillment tracking.
-
-```
-+--------------------------------------------------------------------------------+
-|  SEARCH & FILTER TOOLBAR                                                       |
-|  [Search product...]  [Category: All v]  [Stock: All v]  | 10k Items | $2.5M Val|
-+--------------------------------------------------------------------------------+
-|                                                                                |
-|  MINDFUSION.DATAVIEWS (GRID) — 10,000 ROWS                                     |
-|  #   Product Name        Category     Price     Stock    Rating   Restocked    |
-|  ----------------------------------------------------------------------------  |
-|  1   Garden Hose 503     Office       $336.52   87       3.1      04/17/2026   |
-|  2   Desk Lamp 891       Electronics  $124.10   240      4.8      08/12/2026   |
-|  ... (Virtual scrolling renders only visible viewport rows at 60fps)           |
-|                                                                                |
-+----------------------------------------------------+---------------------------+
-|  MINDFUSION.CHARTING (BAR CHART)                   |  MINDFUSION.GAUGES        |
-|  Inventory Stock & Valuation by Category           |  Fulfillment Health (KPI) |
-|  [ Stock Units ]  [ Valuation ($) ]                |                           |
-|                                                    |         /---\             |
-|   |==|   |==|   |==|   |==|   |==|                 |       (  /85%\ )          |
-|  Elect.  Home  Garden  Sports Office               |        \-------/          |
-|  (Click a bar to filter grid to that category)     |  Fulfillment | Avg Stock  |
-+----------------------------------------------------+---------------------------+
-```
-
-### Core Features
-* **High-Volume Virtualized Grid**: Handles 10,000 generated records with DOM virtualization, keeping memory usage minimal and rendering lightning-fast.
-* **Multi-Column Sorting & Filtering**: Instant search across text, numeric, and date fields using non-destructive functional predicates.
-* **Inline Inplace Editing**: Full inline editing across data types (text inputs, dropdown menus, and datepickers).
-* **Dual-Metric Bar Chart**: Instant toggle between physical inventory units and dollar valuations, with automatic headroom for labels and click-to-filter interaction.
-* **Operational KPI Dial**: Oval gauge with color-coded operational zones (Critical, Warning, Optimal) tracking real-time fulfillment capacity.
-* **Bi-Directional Reactivity**: Edits, row selections, or filter adjustments automatically propagate across the grid, chart, and gauge simultaneously.
+<p align="center">
+  <i>Seamlessly integrate <b>virtualized data grids</b>, <b>interactive multi-series charts</b>, <b>live telemetry gauges</b>, and <b>interactive diagrams</b> into unified, real-time analytics consoles — with zero backend dependencies, rendering datasets of 10,000+ rows smoothly at 60fps.</i>
+</p>
 
 ---
 
-## 🛠️ Reusable Architecture Patterns
+## Quick Start
 
-All dashboard samples in this repository follow shared architectural principles:
+Run the demo samples locally in seconds:
 
-### 1. Zero Backend Requirement
-Data can be generated on the fly (e.g., using lightweight PRNG algorithms like `mulberry32`) or loaded from client-side JSON files. No database or server setup is required to run the samples.
-
-### 2. DOM Virtualization for Large Datasets
-Data grids built with **MindFusion.DataViews** render only visible rows inside the viewport. Whether displaying 500 rows or 50,000 rows, scrolling remains responsive and fluid.
-
-### 3. Responsive, Non-Clipping Layouts
-Dashboards use full-viewport flex column architectures (`display: flex; flex-direction: column; height: 100%;`) combined with dynamic canvas buffer synchronization (`handleResize()`, `clientWidth`/`clientHeight`), ensuring charts and gauges adapt to any screen resolution or aspect ratio without clipping.
-
-### 4. Cross-Component Event Bus
-Every component communicates through standard event dispatchers:
-* `grid.rowSelected` &rarr; Highlights related data points on charts and gauges.
-* `grid.rowUpdated` &rarr; Recalculates aggregate metrics and refreshes visualizations in real time.
-* `chart.dataItemClicked` &rarr; Filters or drills down into grid records.
-
----
-
-## 🏁 Quick Start & Running Locally
-
-Because these dashboard samples are **100% pure client-side JavaScript**, no Node.js build process, npm installs, or backend runtimes are required.
-
-### Option 1: VS Code Live Server
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/MindFusion/JavaScript-Dashboard-Samples.git
-   cd JavaScript-Dashboard-Samples
-   ```
-2. Open the project folder in **VS Code**.
-3. Right-click any dashboard HTML file (e.g., `OperationsDashboard.html`) and double-click the HTML file.
-
-### Option 2: Any Static Web Server
 ```bash
-# Python 3
-python -m http.server 8080
+# Clone the repository
+git clone https://github.com/MindFusion/JavaScript-Dashboard-Samples.git
+cd JavaScript-Dashboard-Samples
 
-# Node.js (npx)
-npx serve .
+# Install lightweight static server
+npm install
 
-# PHP
-php -S localhost:8080
+# Launch interactive portal in your default browser
+npm start
 ```
-Open `http://localhost:8080/OperationsDashboard.html` in your browser.
+
+Or simply open `src/index.html` directly in any modern web browser. **Note:** some of the samples require a server connection for part of the functionality.
 
 ---
 
-## 🧩 About MindFusion JsPack
+## Visual Showcase & Live Samples
 
-**[MindFusion JavaScript Pack](https://mindfusion.eu/javascript-pack.html)** provides enterprise-grade UI components for complex data visualization and interaction:
+| [Executive Summary BI](src/samples/ExecutiveBI.html) | [Supply Chain & Operations](src/samples/Operations.html) |
+| :---: | :---: |
+| [![Executive Summary BI](src/assets/screenshots/Dashboards/ExecutiveBI.png)](src/samples/ExecutiveBI.html) | [![Operations & Inventory](src/assets/screenshots/Dashboards/Operations.png)](src/samples/Operations.html) |
+| **KPI Scorecards &bull; Profit Distribution &bull; Audit Ledger**<br><sub>Corporate performance dashboard with double-row KPI cards, regional growth trends, profit distribution charts, and a real-time audit ledger.</sub> | **10k Virtual Rows &bull; Instant Search &bull; Fulfillment Gauges**<br><sub>Control for warehouse stock levels and logistics tracking 10,000+ items with instant text search, multi-column sorting, and fulfillment gauges.</sub> |
 
-* **[DataViews for JavaScript](https://mindfusion.dev/javascript-grid.html)**: High-speed virtualized data grids with sorting, filtering, editing, and grouping.
-* **[Charting for JavaScript](https://mindfusion.dev/javascript-chart.html)**: Interactive bar, line, pie, radar, financial, area, and 3D charts.
-* **[Gauges for JavaScript](https://mindfusion.dev/javascript-chart.html)**: Customizable circular, oval, and linear gauges with multi-scale dials and animated needles.
-* **[Diagramming for JavaScript](https://mindfusion.dev/javascript-diagram.html)**: Flowcharts, network diagrams, process trees, and schematic layouts.
-* **[Scheduling for JavaScript](https://mindfusion.dev/javascript-scheduler.html)**: Interactive appointment calendars, resource planners, and timetables.
-* **[Mapping for JavaScript](https://mindfusion.dev/javascript-map.html)**: Geographic map controls with shapefile and tile layer support.
-* **[Virtual Keyboard for JavaScript](https://mindfusion.dev/javascript-keyboard.html)**: On-screen touch and virtual keyboards for web applications.
+| [Smart Manufacturing Telemetry](src/samples/Manufacturing.html) | [Santa's Operations Control Dashboard](src/samples/SantasDashboard.html) |
+| :---: | :---: |
+| [![Smart Manufacturing Telemetry](src/assets/screenshots/Dashboards/Manufacturing.png)](src/samples/Manufacturing.html) | [![Santa's Operations Control Dashboard](src/assets/screenshots/Dashboards/SantasOperations.png)](src/samples/SantasDashboard.html) |
+| **Animated Radar Array &bull; Analog Clock &bull; Industrial QC**<br><sub>Industrial IoT dashboard featuring an animated radar sensor array, production assembly lines, digital twin analog clock, and live quality control grid.</sub> | **Route Diagram &bull; Live Telemetry &bull; Mach Speedometer**<br><sub>Tracking for global delivery routes, gift dispatch counters, mach speed gauges, toy workshop funnels, and an IT audit of the Naughty & Nice list.</sub> |
+
+| [Venture Capital Portfolio](src/samples/VentureCapital.html) | [Cloud Infrastructure Performance](src/samples/Performance.html) |
+| :---: | :---: |
+| [![Venture Capital Portfolio](src/assets/screenshots/Dashboards/VentureCapital.png)](src/samples/VentureCapital.html) | [![Cloud Infrastructure Performance](src/assets/screenshots/Dashboards/Performance.png)](src/samples/Performance.html) |
+| **Deal Flow Funnel &bull; ARR Multiples &bull; Burn Rates**<br><sub>Investment analytics console tracking fund performance, ARR growth multiples, runway burn rates, deal flow conversion pipelines, and sector allocation charts.</sub> | **CPU Clusters &bull; Bandwidth Curves &bull; Live Health**<br><sub>High-frequency data center telemetry monitoring CPU clusters, network bandwidth, memory consumption, node health, and live log metrics.</sub> |
+
+| [Widget Gallery & Code Catalog](src/samples/Gallery.html) | [Themes & Dynamic Styling Engine](src/samples/Themes.html) |
+| :---: | :---: |
+| [![Widget Gallery](src/assets/screenshots/Dashboards/Gallery.png)](src/samples/Gallery.html) | [![Themes & Dynamic Styling](src/assets/screenshots/Dashboards/Themes.png)](src/samples/Themes.html) |
+| **Responsive Grid &bull; Code Snippets &bull; Edit/View Modes**<br><sub>Comprehensive showcase of all available MindFusion.Dashboards widgets paired with definitions and live View/Edit mode switching.</sub> | **ThemeManager &bull; 12 Color Schemes &bull; Cross-Control**<br><sub>Interactive styling manager illustrating live theme switching across Dashboards, Charting, Diagramming, Scheduling, DataViews Grid, and UI controls.</sub> |
+
+| [Custom Widgets Extensibility](src/samples/CustomWidgets.html) | [Diagram Layout Engine](src/samples/DiagramLayout.html) |
+| :---: | :---: |
+| [![Custom Widgets Extensibility](src/assets/screenshots/Dashboards/CustomWidgets.png)](src/samples/CustomWidgets.html) | [![Diagram Layout Engine](src/assets/screenshots/Dashboards/DiagramLayout.png)](src/samples/DiagramLayout.html) |
+| **Widget Subclassing &bull; Registry API &bull; Custom Palettes**<br><sub>Demonstrates extending the dashboard framework by subclassing DashboardWidget, registering custom widgets in the palette, and arranging them dynamically.</sub> | **Graph Algorithms &bull; Network Topology &bull; Visual Links**<br><sub>Presents dashboard widgets as interactive nodes within a diagram canvas, supporting custom link routing, visual dependencies, and automated graph layout algorithms.</sub> |
 
 ---
 
-## 🔗 Links & Resources
+## Repository Architecture
 
-* 🌐 **MindFusion Website**: [mindfusion.dev](https://mindfusion.dev)
-* 📦 **Download Free Trial**: [MindFusion JsPack Download](https://mindfusion.dev/javascript-pack.html)
-* 📖 **Documentation**: [JsPack Online Help & Guides](https://mindfusion.dev/docs/javascript/pack/Introduction_19.htm)
-* 💬 **Support Forum**: [Community Discussion Forum](https://mindfusion.dev/Forum/YaBB.pl)
-* 📧 **Contact Support**: [support@mindfusion.eu](mailto:support@mindfusion.eu)
+The project is structured into clean, modular layers separating presentation views, data sources, themes, visual assets, and runtime engines:
+
+```
+JavaScript-Dashboard-Samples/
+├── LICENSE
+├── README.md                       # Project documentation & visual showcase
+├── package.json                    # Project configuration & npm start script
+│
+└── src/
+    ├── index.html                  # Launch page with interactive card tiles
+    ├── mindfusion_lic.txt          # license file
+    │
+    ├── samples/                    # All 10 dashboard samples (HTML + JS pairs)
+    │   ├── ExecutiveBI.html / .js  # Executive Summary Business Intelligence
+    │   ├── Operations.html / .js   # Supply Chain & 10,000-row inventory oversight
+    │   ├── VentureCapital.html / .js # VC portfolio, ARR growth & burn rate metrics
+    │   ├── Performance.html / .js  # Real-time cloud data center infrastructure
+    │   ├── Manufacturing.html / .js# Industrial IoT telemetry with animated radar array
+    │   ├── SantasDashboard.html / .js # Mission control with route diagram & live counters
+    │   ├── Gallery.html / .js      # Complete widget catalog with live Edit/View modes
+    │   ├── Themes.html / .js       # General ThemeManager (12 color schemes)
+    │   ├── CustomWidgets.html / .js# Extensibility API: subclassing & custom palettes
+    │   └── DiagramLayout.html / .js# Network topology with automated graph layouts
+    │
+    ├── data/                       # Isolated mock data models & custom data sources
+    │   ├── ChartDataSource.js
+    │   ├── CustomDataSource.js
+    │   ├── MockDataSource.js
+    │   ├── operations_data.js
+    │   ├── VCMockData.js
+    │   ├── participants.js
+    │   └── states.js
+    │
+    ├── assets/                     # Media, icons, and visual branding (no code)
+    │   ├── car1.svg
+    │   ├── dataflow_logo.png
+    │   ├── icons/                  # Grid and navigation glyphs
+    │   └── screenshots/Dashboards/ # High-resolution sample preview tiles
+    │
+    ├── themes/                     # stylesheet files
+    │   ├── dashboards/             # standard, dark, light, classic, christmas-night
+    │   ├── chart/                  # Isolated scoped stylesheets (dark, light, standard)
+    │   ├── grid/                   # DataViews table themes & icons
+    │   ├── scheduler/              # Calendar themes & icons
+    │   └── ui/                     # Common UI controls & icons
+    │
+    ├── scripts/                    # MindFusion JavaScript library scripts
+    └── common/                     # Shared showcase shell chrome (samples.css, samples.js)
+```
 
 ---
 
-## 📄 License
-These dashboard samples are provided under the [MindFusion End User License Agreement](https://mindfusion.dev/eula.html). Free trial and evaluation versions of all MindFusion components are available for download.
+## Key Technical Highlights
+
+* **High-Performance Virtual Scrolling**: DataViews Grid renders only the visible rows in the viewport, maintaining 60fps performance even when scrolling through datasets of tens of thousands of rows.
+* **Responsive Multi-Level Layout**: Dashboards dynamically adapt from wide multi-monitor executive wallboards down to compact laptops without clipping gauges or charts.
+* **Unified Cross-Control Theming**: Managed centrally via `MindFusion.Controls.ThemeManager.currentTheme`, cascading stylesheets automatically across grids, charts, calendars, gauges, and diagrams.
+* **Extensibility by Design**: Subclass `Dashboards.DashboardWidget` to wrap any bespoke DOM widget, chart type, or Web Component into the drag-and-drop dashboard canvas.
+* **Zero External Dependencies**: Pure client-side JavaScript that integrates seamlessly with vanilla HTML/JS, React, Angular, Vue, or any web framework.
+
+---
+
+## License & Commercial Support
+
+The MindFusion JavaScript Pack is available under commercial licenses with free trial.
+* Visit the [MindFusion JavaScript Dashboard Library Homepage](https://mindfusion.eu/javascript-dashboard.html) to explore documentation and full API references.
+* Visit the [MindFusion JavaScript Pack Buy Page](https://mindfusion.eu/buy-javascript-pack.html) for licensing terms, maintenance, and enterprise support.

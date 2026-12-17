@@ -1,0 +1,126 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+	<title>MindFusion Dashboards Sample - Manufacturing</title>
+	<link href="../common/samples.css" rel="stylesheet" />
+
+	<link href="../themes/ui/common-ui.css" rel="stylesheet" />
+	<link rel="stylesheet" type="text/css" href="../themes/grid/dark.css" />
+	<link rel="stylesheet" type="text/css" href="../Dashboards/themes/dark.css" />
+	<style>
+		.mfb-dashboard {
+			background-color: #0f172a !important;
+		}
+
+		.mfb-kpi-header {
+			color: #38bdf8;
+			font-weight: 600;
+			text-transform: uppercase;
+			letter-spacing: 0.05em;
+		}
+
+		.mfb-kpi-value {
+			color: #f8fafc;
+			font-weight: 700;
+		}
+
+		.category-label {
+			font-size: 16px;
+			font-weight: 600;
+			text-align: center;
+			background-color: #1e293b !important;
+			color: #f8fafc !important;
+			padding: 8px 12px;
+			border-radius: 6px;
+		}
+
+		.status-label {
+			display: flex;
+			height: 100%;
+			background-color: #1e293b !important;
+			color: #10b981 !important;
+			font-weight: 600;
+			text-align: center;
+			border-radius: 6px;
+		}
+
+		.status-label span {
+			margin: auto;
+		}
+
+		.mfc-radar-chart {
+			--mfc-common-series-fill-0: #10b981;
+			--mfc-common-series-stroke-0: #10b981;
+		}
+
+		.mfg-linear-gauge {
+			--mfg-gauge-background: #1e293b;
+			--mfg-gauge-scale-background: #0284c7;
+			--mfg-gauge-pointer-background: #f8fafc;
+		}
+
+		.mfg-oval-gauge {
+			--mfg-gauge-background: #1e293b;
+			--mfg-gauge-scale-background: #10b981;
+			--mfg-gauge-pointer-background: #f8fafc;
+		}
+	</style>
+</head>
+
+<body>
+
+	<div id="header" style="height: 49px;">
+		<div style="float: left; margin-left: 5px;">
+			<a href="../index.html" style="margin-left: 10px;">Index</a>
+		</div>
+		<div style="float: right; margin-right: 5px;">
+			<a href="Manufacturing.js" style="margin-right: 10px;">View source</a>
+			<button id="expandButton" onclick="onExpandCollapse()">
+				&rsaquo;
+			</button>
+		</div>
+	</div>
+	<div id="info" style="top: 60px; bottom: 24px;">
+		<div id="infoTab" style="padding: 10px;">
+			<h1>
+				About this sample
+			</h1>
+			<p id="pinfo">
+				This sample demonstrates the various widgets available within MindFusion Dashboard.
+			</p>
+		</div>
+	</div>
+	<div id="content" style="top: 60px; bottom: 24px;">
+		<div style="position: absolute; left:0; right: 0; top: 0px; bottom: 0px;overflow-y: auto;">
+			<div style="width: 100%; height: 100%;">
+				<div id="dashboard" style="width: 100%; height: 100%;">
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="footer" style="height: 24px;">
+		<span id="copyright"></span>
+	</div>
+	<script src="../scripts/collections.js" type="text/javascript"></script>
+	<script src="../scripts/drawing.js" type="text/javascript"></script>
+	<script src="../scripts/controls.js" type="text/javascript"></script>
+	<script src="../scripts/graphs.js" type="text/javascript"></script>
+	<script src="../scripts/animations.js" type="text/javascript"></script>
+	<script src="../scripts/diagramming.js" type="text/javascript"></script>
+	<script src="../scripts/common.js" type="text/javascript"></script>
+	<script src="../scripts/common-collections.js" type="text/javascript"></script>
+	<script src="../scripts/common-ui.js" type="text/javascript"></script>
+	<script src="../scripts/dataviews.js" type="text/javascript"></script>
+	<script src="../scripts/gauges.js" type="text/javascript"></script>
+	<script src="../scripts/charting.js" type="text/javascript"></script>
+	<script src="../scripts/scheduling.js" type="text/javascript"></script>
+	<script src="../scripts/mapping.js" type="text/javascript"></script>
+	<script src="../scripts/dashboards.js" type="text/javascript"></script>
+
+	<script src="Manufacturing.js" type="text/javascript"></script>
+
+	<script type="text/javascript" src="../common/samples.js"></script>
+</body>
+
+</html>

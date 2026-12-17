@@ -1,0 +1,180 @@
+html 
+{
+	height: 100%;
+	width: 100%;
+}
+
+body 
+{
+	font: 14px/22px "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+	margin: 0px;
+	color: #37474f;
+	background-color: #fafbfc;
+}
+
+select
+{
+	font: 13px/20px "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+	padding: 3px 8px;
+	border: 1px solid #cfd8dc;
+	border-radius: 4px;
+	outline: none;
+	background-color: #ffffff;
+	color: #37474f;
+}
+
+input[type=text],
+input[type=number],
+input[type=password]
+{
+	font: 13px/20px "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+	border: 1px solid #cfd8dc;
+	border-radius: 4px;
+	padding: 4px 8px;
+	outline: none;
+	background-color: #ffffff;
+	color: #37474f;
+}
+
+button
+{
+	font: 13px/20px "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+}
+
+::selection
+{
+	background-color: #cfd8dc;
+	color: #263238;
+}
+
+::-moz-selection
+{
+	background-color: #cfd8dc;
+	color: #263238;
+}
+
+#header
+{
+        background-color: #ffffff;
+        border-bottom: 1px solid #e0e4e8;
+        overflow: auto;
+        padding: 6px 12px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+        position: relative;
+        z-index: 100;
+        box-sizing: border-box;
+}
+
+#content
+{
+	position: absolute;
+	left: 0px;
+	right: 401px;
+}
+
+#footer
+{
+	background-color: #ffffff;
+	border-top: 1px solid #e0e4e8;
+	position: absolute;
+	bottom: 0px;
+	left: 0px;
+	right: 0px;
+	height: 24px;
+	line-height: 24px;
+	box-sizing: border-box;
+}
+
+.label
+{
+	font-weight: 600;
+	color: #607d8b;
+	display: block;
+	margin-bottom: 2px;
+	font-size: 13px;
+}
+
+#info
+{
+	width: 400px;
+	overflow: auto;
+	position: absolute;
+	right: 0px;
+	border-left: 1px solid #e0e4e8;
+	background-color: #ffffff;
+}
+
+#infoTab
+{
+	padding: 16px;
+}
+
+#infoTab h1
+{
+	font-size: 18px;
+	font-weight: 700;
+	color: #263238;
+	margin: 0 0 10px 0;
+	letter-spacing: -0.3px;
+}
+
+#infoTab p
+{
+	font-size: 13px;
+	line-height: 20px;
+	color: #546e7a;
+	margin: 0 0 12px 0;
+}
+
+#copyright
+{
+	display: block;
+	margin: 0 16px;
+	float: right;
+	font-size: 12px;
+	color: #90a4ae;
+}
+
+hr
+{
+	border-width: 0px;
+	height: 1px;
+	background-image: -webkit-linear-gradient(left, rgba(226,228,231,0), rgba(226,228,231,1), rgba(226,228,231,0));
+	background-image: -moz-linear-gradient(left, rgba(226,228,231,0), rgba(226,228,231,1), rgba(226,228,231,0));
+	background-image: -ms-linear-gradient(left, rgba(226,228,231,0), rgba(226,228,231,1), rgba(226,228,231,0));
+	background-image: -o-linear-gradient(left, rgba(226,228,231,0), rgba(226,228,231,1), rgba(226,228,231,0));
+}
+
+#header a:link, 
+#header a:visited {
+	background-color: #f1f3f7;
+	border-radius: 4px;
+	color: #37474f;
+	padding: 5px 12px;
+	text-align: center; 
+	text-decoration: none;
+	display: inline-block;
+	font-weight: 500;
+	font-size: 13px;
+	transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+#header a:hover, 
+#header a:active {
+	background-color: #e2e6ed;
+	color: #1e293b;
+}
+
+#header #expandButton {
+	background-color: transparent;
+	border: none;
+	font-size: 20px;
+	cursor: pointer;
+	color: #78909c;
+	vertical-align: middle;
+	transition: color 0.15s ease;
+}
+
+#header #expandButton:hover {
+	color: #37474f;
+}

@@ -1,0 +1,118 @@
+/* ========================================================
+   THEMES SAMPLE - STANDALONE CHARTS LIGHT THEME
+   Dedicated to #chart_p in Themes sample
+   ======================================================== */
+
+#chart_p,
+#chart_p canvas,
+#chart_p .section,
+#chart_p .section_p,
+#chart_p .section_2,
+#chart_p .section_5 {
+    background-color: #ffffff;
+    border-radius: 6px;
+    --mfc-background: #ffffff;
+    --mfc-plot-background: #ffffff;
+    --mfc-axis-stroke: #94a3b8;
+    --mfc-axis-labels-brush: #475569;
+    --mfc-axis-title-brush: #0f172a;
+    --mfc-grid-line-color: #f1f5f9;
+    --mfc-grid-color1: #ffffff;
+    --mfc-grid-color2: #f8fafc;
+    --mfc-grid-color-1: #ffffff;
+    --mfc-grid-color-2: #f8fafc;
+    --mfc-legend-background: #ffffff;
+    --mfc-legend-border-stroke: #cbd5e1;
+    --mfc-legend-title-brush: #0284c7;
+    --mfc-title-brush: #0f172a;
+    --mfc-subtitle-brush: #475569;
+    --mfc-data-labels-brush: #0f172a;
+    --mfc-data-labels-background: #f1f5f9;
+    --mfc-callout-stroke: #64748b;
+    --mfc-plot-border-stroke: #ffffff;
+    /* Fonts */
+    --mfc-axis-labels-font-name: 'Segoe UI', Tahoma, Verdana, 'sans-serif';
+    --mfc-axis-labels-font-size: 11px;
+    --mfc-axis-title-font-name: 'Segoe UI', Tahoma, Verdana, 'sans-serif';
+    --mfc-axis-title-font-size: 12px;
+    --mfc-axis-title-font-style: bold;
+    --mfc-data-labels-font-name: 'Segoe UI', Tahoma, Verdana, 'sans-serif';
+    --mfc-data-labels-font-size: 12px;
+    /* Series Palette - Daylight */
+    --mfc-common-series-fill-0: #2563eb;
+    --mfc-common-series-fill-1: #f59e0b;
+    --mfc-common-series-fill-2: #059669;
+    --mfc-common-series-fill-3: #7c3aed;
+    --mfc-common-series-fill-4: #ea580c;
+
+    --mfc-common-series-stroke-0: #ffffff;
+    --mfc-common-series-stroke-1: #ffffff;
+    --mfc-common-series-stroke-2: #ffffff;
+    --mfc-common-series-stroke-3: #ffffff;
+    --mfc-common-series-stroke-4: #ffffff;
+    --mfc-uniform-series-stroke-thickness: 1px;
+}
+
+#chart_p #lineChart,
+#chart_p #radarChart,
+#chart_p #barChart {
+    --mfc-common-series-stroke-thickness-0: 4px;
+    --mfc-common-series-stroke-thickness-1: 4px;
+    --mfc-common-series-stroke-thickness-2: 4px;
+    --mfc-common-series-stroke-thickness-3: 4px;
+    --mfc-common-series-stroke-thickness-4: 4px;
+
+    --mfc-common-series-stroke-0: #2563eb;
+    --mfc-common-series-stroke-1: #f59e0b;
+    --mfc-common-series-stroke-2: #059669;
+    --mfc-common-series-stroke-3: #7c3aed;
+    --mfc-common-series-stroke-4: #ea580c;
+}
+
+#chart_p #areaChart {
+    --mfc-common-series-fill-0: rgba(37, 99, 235, 0.7);
+    --mfc-common-series-fill-1: rgba(245, 158, 11, 0.7);
+    --mfc-common-series-fill-2: rgba(5, 150, 105, 0.7);
+    --mfc-common-series-fill-3: rgba(124, 58, 237, 0.7);
+    --mfc-common-series-fill-4: rgba(234, 88, 12, 0.7);
+}
+
+#chart_p #candlestickChart {
+    --mfc-candlestick-rising-brush: #047857;
+    --mfc-candlestick-falling-brush: #c2410c;
+    --mfc-candlestick-stroke: #94a3b8;
+    --mfc-candlestick-stroke-thickness: 1.5px;
+    --mfc-common-series-stroke-0: #1d4ed8;
+    --mfc-common-series-stroke-1: #d97706;
+    --mfc-common-series-stroke-2: #047857;
+    --mfc-common-series-stroke-3: #6d28d9;
+    --mfc-common-series-stroke-4: #c2410c;
+    --mfc-common-series-stroke-thickness-0: 1.5px;
+    --mfc-common-series-stroke-thickness-1: 1.5px;
+    --mfc-common-series-stroke-thickness-2: 1.5px;
+    --mfc-common-series-stroke-thickness-3: 1.5px;
+    --mfc-common-series-stroke-thickness-4: 1.5px;
+}
+
+#chart_p #pieChart,
+#chart_p #funnelChart,
+#chart_p #towerChart {
+    --mfc-series-fill-0-0: #2563eb;
+    --mfc-series-fill-0-1: #f59e0b;
+    --mfc-series-fill-0-2: #059669;
+    --mfc-series-fill-0-3: #dc2626;
+    --mfc-series-fill-0-4: #7c3aed;
+    --mfc-series-fill-0-5: #0284c7;
+    --mfc-series-fill-0-6: #ea580c;
+    --mfc-series-fill-0-7: #475569;
+
+    --mfc-series-stroke-0-0: #ffffff;
+    --mfc-series-stroke-0-1: #ffffff;
+    --mfc-series-stroke-0-2: #ffffff;
+    --mfc-series-stroke-0-3: #ffffff;
+    --mfc-series-stroke-0-4: #ffffff;
+    --mfc-series-stroke-0-5: #ffffff;
+    --mfc-series-stroke-0-6: #ffffff;
+    --mfc-series-stroke-0-7: #ffffff;
+    --mfc-series-stroke-thickness-0-0: 1px;
+}

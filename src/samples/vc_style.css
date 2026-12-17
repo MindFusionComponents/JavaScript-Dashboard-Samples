@@ -1,0 +1,346 @@
+/* Modern VC Dashboard Theme matching dashboard_sample.png */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f0f6ff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1e293b;
+}
+
+#app-container {
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 16px;
+    gap: 16px;
+}
+
+#main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#sidebar {
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Card Styling */
+.vc-card {
+    background: #ffffff;
+    border-radius: 8px;
+    border: none !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+/* Header */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4px;
+}
+
+.dashboard-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}
+
+.dashboard-subtitle {
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 4px;
+}
+
+/* MindFusion KPI Widget Styling */
+#kpi-container,
+#kpi-container.mfb-dashboard,
+#kpi-container .mfb-dashboard {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+#kpi-container .mfb-widget-container {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+}
+
+.mfb-kpi-widget {
+    background: #ffffff;
+    border-radius: 8px;
+    border: none !important;
+    padding: 8px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    min-height: 75px;
+    box-sizing: border-box;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.mfb-kpi-header {
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    color: #475569 !important;
+    margin: 0 !important;
+}
+
+.mfb-kpi-value {
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    color: #0284c7 !important;
+    margin: 2px 0 !important;
+}
+
+.mfb-kpi-widget.dark-val .mfb-kpi-value {
+    color: #0f172a !important;
+}
+
+.mfb-kpi-change {
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    padding: 2px 6px !important;
+    border-radius: 4px !important;
+    width: fit-content !important;
+    align-self: flex-start !important;
+}
+
+.mfb-kpi-widget.gain .mfb-kpi-change,
+.mfb-kpi-change.gain {
+    color: #16a34a !important;
+    background: #f0fdf4 !important;
+}
+
+.mfb-kpi-widget.positive .mfb-kpi-change,
+.mfb-kpi-change.positive {
+    color: #16a34a !important;
+    background: #f0fdf4 !important;
+}
+
+.mfb-kpi-widget.negative .mfb-kpi-change,
+.mfb-kpi-change.negative {
+    color: #dc2626 !important;
+    background: #fef2f2 !important;
+}
+
+.kpi-box {
+    background: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 85px;
+    box-sizing: border-box;
+}
+
+.kpi-title {
+    font-size: 13px;
+    font-weight: 500;
+    color: #475569;
+    margin: 0;
+}
+
+.kpi-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-top: 8px;
+}
+
+.kpi-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0284c7;
+    margin: 0;
+}
+
+.kpi-value.dark {
+    color: #0f172a;
+}
+
+.kpi-change {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.kpi-change.positive {
+    color: #ef4444; /* Matches image showing positive with red/coral in some contexts or green */
+}
+
+.kpi-change.negative {
+    color: #dc2626;
+}
+
+.kpi-change.gain {
+    color: #10b981;
+}
+
+/* Trend Chart Card */
+.chart-card {
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+}
+
+.chart-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 8px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.legend-dot.deployed { background-color: #0284c7; }
+.legend-dot.deals { background-color: #38bdf8; }
+
+#trend-chart-container {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+}
+
+/* Portfolio Grid Card */
+.grid-card {
+    min-height: 280px;
+}
+
+.grid-card h3 {
+    margin: 0 0 12px 0;
+    font-size: 15px;
+    color: #0f172a;
+}
+
+#portfolio-grid-container {
+    width: 100%;
+    height: 240px;
+}
+
+/* Sidebar Controls */
+.filter-group {
+    margin-bottom: 14px;
+}
+
+.filter-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 6px;
+}
+
+.filter-select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #334155;
+    background-color: #ffffff;
+    outline: none;
+    cursor: pointer;
+}
+
+.filter-select:focus {
+    border-color: #0284c7;
+}
+
+/* Schedule / Calendar Card */
+.schedule-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 330px;
+}
+
+.schedule-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.schedule-header h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+#calendar-view {
+    flex: 1;
+    width: 100%;
+    height: 280px;
+}
+
+/* Contact / Support Card matching the image */
+.support-card {
+    background: #f8fafc;
+    border: none !important;
+    border-radius: 8px;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.support-info h4 {
+    margin: 0 0 6px 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.support-links {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.support-link {
+    font-size: 12px;
+    color: #0284c7;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.support-link:hover {
+    text-decoration: underline;
+}
+
+.partner-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #cbd5e1;
+    border: 2px solid #ffffff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}

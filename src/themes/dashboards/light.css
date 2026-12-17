@@ -1,0 +1,332 @@
+/* ========================================================
+   MINDFUSION LIGHT THEME
+   ======================================================== */
+
+/* Dashboard Styles */
+.mfb-dashboard.light .mfb-widget-container {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+}
+
+.mfb-dashboard.light .mfb-kpi-widget {
+    background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+    color: #334155;
+    border-left: 4px solid #64748b;
+}
+
+.mfb-dashboard.light .mfb-kpi-widget .mfb-kpi-header {
+    color: #64748b;
+    font-weight: 600;
+}
+
+.mfb-dashboard.light .mfb-kpi-widget .mfb-kpi-value {
+    color: #0f172a;
+    font-weight: 800;
+}
+
+.mfb-dashboard.light .mfb-kpi-widget .mfb-kpi-value {
+    color: #0f172a;
+    font-weight: 800;
+    font-size: xx-large;
+    font-size: 1.8rem;
+}
+
+
+/* KPI Trend Indicators */
+.mfb-dashboard.light .mfb-kpi-widget .mfb-kpi-change {
+    font-size: 1.1rem;
+    font-weight: 600;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.mfb-dashboard.light .mfb-kpi-widget-trend-up .mfb-kpi-change {
+    color: #059669;
+    /* Emerald Green for gains */
+}
+
+.mfb-dashboard.light .mfb-kpi-widget-trend-up .mfb-kpi-change:before {
+    content: "\2B06 ";
+}
+
+.mfb-dashboard.light .mfb-kpi-widget-trend-down .mfb-kpi-change {
+    color: #dc2626;
+    /* Coral Red for losses */
+}
+
+.mfb-dashboard.light .mfb-kpi-widget-trend-down .mfb-kpi-change:before {
+    content: "\2B07 ";
+}
+
+
+.mfb-dashboard.light .mfb-label-widget {
+    background-color: #f8fafc;
+    color: #334155;
+    font-size: 1.1em;
+    font-weight: 500;
+    padding: 10px;
+    border-left: 4px solid #94a3b8;
+}
+
+
+/* Charting Styles */
+.mfb-dashboard.light .mfc-area-chart,
+.mfb-dashboard.light .mfc-line-chart,
+.mfb-dashboard.light .mfc-bar-chart,
+.mfb-dashboard.light .mfc-bubble-chart,
+.mfb-dashboard.light .mfc-candlestick-chart,
+.mfb-dashboard.light .mfc-scatter-chart,
+.mfb-dashboard.light .mfc-radar-chart,
+.mfb-dashboard.light .mfc-tower-chart,
+.mfb-dashboard.light .mfc-pie-chart,
+.mfb-dashboard.light .mfc-funnel-chart {
+    --mfc-background: #ffffff;
+    --mfc-plot-background: #ffffff;
+    --mfc-axis-stroke: #94a3b8;
+    --mfc-axis-labels-brush: #475569;
+    --mfc-axis-title-brush: #0f172a;
+    --mfc-grid-line-color: #f1f5f9;
+    --mfc-grid-color1: #ffffff;
+    --mfc-grid-color2: #f8fafc;
+    --mfc-grid-color-1: #ffffff;
+    --mfc-grid-color-2: #f8fafc;
+    --mfc-legend-background: #ffffff;
+    --mfc-legend-border-stroke: #cbd5e1;
+    --mfc-legend-title-brush: #0284c7;
+    --mfc-title-brush: #0f172a;
+    --mfc-subtitle-brush: #475569;
+    --mfc-data-labels-brush: #0f172a;
+    --mfc-data-labels-background: #f1f5f9;
+    --mfc-callout-stroke: #64748b;
+    --mfc-plot-border-stroke: #ffffff;
+    /* Hidden border */
+    /* Fonts */
+    --mfc-axis-labels-font-name: 'Segoe UI', Tahoma, Verdana, 'sans-serif';
+    --mfc-axis-labels-font-size: 11px;
+    --mfc-axis-title-font-name: 'Segoe UI', Tahoma, Verdana, 'sans-serif';
+    --mfc-axis-title-font-size: 12px;
+    --mfc-axis-title-font-style: bold;
+    --mfc-data-labels-font-name: 'Segoe UI', Tahoma, Verdana, 'sans-serif';
+    --mfc-data-labels-font-size: 12px;
+    /* Series Palette - Daylight Palette (distinct from modern-dark) */
+    --mfc-common-series-fill-0: #2563eb;
+    /* Royal Blue */
+    --mfc-common-series-fill-1: #f59e0b;
+    /* Warm Amber */
+    --mfc-common-series-fill-2: #059669;
+    /* Fresh Green */
+    --mfc-common-series-fill-3: #7c3aed;
+    /* Electric Purple */
+    --mfc-common-series-fill-4: #ea580c;
+    /* Tangerine */
+
+    --mfc-common-series-stroke-0: #ffffff;
+    --mfc-common-series-stroke-1: #ffffff;
+    --mfc-common-series-stroke-2: #ffffff;
+    --mfc-common-series-stroke-3: #ffffff;
+    --mfc-common-series-stroke-4: #ffffff;
+    --mfc-uniform-series-stroke-thickness: 1px;
+}
+
+/* ========================================================
+   SPECIFIC CHART TYPE OVERRIDES (Inherited or Direct)
+   ======================================================== */
+
+.mfb-dashboard.light .mfc-line-chart,
+.mfb-dashboard.light .mfc-bar-chart,
+.mfb-dashboard.light .mfc-radar-chart,
+.mfb-dashboard.light .mfc-scatter-chart {
+    --mfc-common-series-stroke-thickness-0: 5px;
+    --mfc-common-series-stroke-thickness-1: 5px;
+    --mfc-common-series-stroke-thickness-2: 5px;
+    --mfc-common-series-stroke-thickness-3: 5px;
+    --mfc-common-series-stroke-thickness-4: 5px;
+
+    --mfc-common-series-stroke-0: #2563eb;
+    --mfc-common-series-stroke-1: #f59e0b;
+    --mfc-common-series-stroke-2: #059669;
+    --mfc-common-series-stroke-3: #7c3aed;
+    --mfc-common-series-stroke-4: #ea580c;
+}
+
+.mfb-dashboard.light .mfc-area-chart {
+    --mfc-common-series-fill-0: rgba(37, 99, 235, 0.7);
+    --mfc-common-series-fill-1: rgba(245, 158, 11, 0.7);
+    --mfc-common-series-fill-2: rgba(5, 150, 105, 0.7);
+    --mfc-common-series-fill-3: rgba(124, 58, 237, 0.7);
+    --mfc-common-series-fill-4: rgba(234, 88, 12, 0.7);
+}
+
+.mfb-dashboard.light .mfc-candlestick-chart {
+    --mfc-candlestick-rising-brush: #047857;
+    --mfc-candlestick-falling-brush: #c2410c;
+    --mfc-candlestick-stroke: #94a3b8;
+    --mfc-candlestick-stroke-thickness: 1.5px;
+    --mfc-common-series-stroke-0: #1d4ed8;
+    --mfc-common-series-stroke-1: #d97706;
+    --mfc-common-series-stroke-2: #047857;
+    --mfc-common-series-stroke-3: #6d28d9;
+    --mfc-common-series-stroke-4: #c2410c;
+    --mfc-common-series-stroke-thickness-0: 1.5px;
+    --mfc-common-series-stroke-thickness-1: 1.5px;
+    --mfc-common-series-stroke-thickness-2: 1.5px;
+    --mfc-common-series-stroke-thickness-3: 1.5px;
+    --mfc-common-series-stroke-thickness-4: 1.5px;
+}
+
+.mfb-dashboard.light .mfc-pie-chart,
+.mfb-dashboard.light .mfc-funnel-chart,
+.mfb-dashboard.light .mfc-tower-chart {
+    --mfc-series-fill-0-0: #2563eb;
+    --mfc-series-fill-0-1: #f59e0b;
+    --mfc-series-fill-0-2: #059669;
+    --mfc-series-fill-0-3: #dc2626;
+    --mfc-series-fill-0-4: #7c3aed;
+    --mfc-series-fill-0-5: #0284c7;
+    --mfc-series-fill-0-6: #ea580c;
+    --mfc-series-fill-0-7: #10b981;
+
+    /* Segment cutout outlines */
+    --mfc-series-stroke-0-0: #ffffff;
+    --mfc-series-stroke-0-1: #ffffff;
+    --mfc-series-stroke-0-2: #ffffff;
+    --mfc-series-stroke-0-3: #ffffff;
+    --mfc-series-stroke-0-4: #ffffff;
+    --mfc-series-stroke-0-5: #ffffff;
+    --mfc-series-stroke-0-6: #ffffff;
+    --mfc-series-stroke-0-7: #ffffff;
+    --mfc-series-stroke-thickness-0-0: 1px;
+}
+
+/* Gauges Styles */
+.mfb-dashboard.light .mfg-linear-gauge,
+.mfb-dashboard.light .mfg-oval-gauge {
+    --mfg-gauge-background: transparent;
+    --mfg-gauge-stroke: #cbd5e1;
+    --mfg-gauge-stroke-thickness: 1;
+    --mfg-gauge-scale-background: #f2f2f2;
+    --mfg-gauge-scale-stroke: #cbd5e1;
+    --mfg-gauge-scale-stroke-thickness: 1;
+    --mfg-gauge-pointer-background: #ea580c;
+    /* Tangerine Orange needle */
+    --mfg-gauge-pointer-stroke: #ea580c;
+    --mfg-gauge-pointer-stroke-thickness: 1;
+    --mfg-gauge-tick-background: #0f172a;
+    /* Deep charcoal numbers & ticks */
+    --mfg-gauge-tick-stroke: #475569;
+    --mfg-gauge-tick-stroke-thickness: 1;
+    --mfg-gauge-font-name: 'Segoe UI', Tahoma, Verdana, 'sans-serif';
+    --mfg-gauge-font-size: 11;
+    --mfg-gauge-font-style: bold;
+}
+
+/* Diagramming Styles */
+.mfd-diagramnode.light {
+    --stroke: #cbd5e1;
+    --stroke-thickness: 1.5px;
+    --font-name: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    --font-size: 11px;
+    --text-color: #0f172a;
+    --shadow-color: transparent;
+    --selected-brush: rgba(2, 132, 199, 0.15);
+    --selected-stroke: #0284c7;
+}
+
+.mfd-shapenode.light {
+    --brush: #ffffff;
+    --stroke: #0284c7;
+    --stroke-thickness: 1.5px;
+    --text-color: #0f172a;
+    --selected-brush: rgba(2, 132, 199, 0.2);
+    --selected-stroke: #0284c7;
+}
+
+.mfd-containernode.light {
+    --brush: rgba(248, 250, 252, 0.85);
+    --caption-brush: #e2e8f0;
+    --stroke: #cbd5e1;
+    --stroke-thickness: 1.5px;
+    --text-color: #0f172a;
+    --selected-brush: rgba(2, 132, 199, 0.15);
+    --selected-stroke: #0284c7;
+}
+
+.mfd-tablenode.light {
+    --brush: #ffffff;
+    --caption-brush: #f1f5f9;
+    --stroke: #cbd5e1;
+    --stroke-thickness: 1px;
+    --text-color: #0f172a;
+    --vertical-border-stroke: #e2e8f0;
+    --horizontal-border-stroke: #e2e8f0;
+    --selected-brush: rgba(2, 132, 199, 0.15);
+    --selected-stroke: #0284c7;
+}
+
+.mfd-controlnode.light {
+    background-color: #ffffff;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 8px;
+    font-family: 'Segoe UI', Tahoma, Verdana, 'sans-serif';
+}
+
+.mfd-controlnode.light button {
+    background-color: #0284c7;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 4px;
+}
+
+.mfd-controlnode.light button:hover {
+    background-color: #0ea5e9;
+}
+
+.mfd-freeformnode.light {
+    --brush: #ffffff;
+    --stroke: #0284c7;
+    --stroke-thickness: 1.5px;
+}
+
+.mfd-diagramlink.light {
+    --stroke: #0284c7;
+    --stroke-thickness: 2px;
+    --text-color: #0f172a;
+}
+
+.mfd-diagramitem.light {
+    --brush: #ffffff;
+    --selected-stroke: #0284c7;
+    --selected-brush: rgba(2, 132, 199, 0.2);
+}
+
+.mfd-diagram.light {
+    --back-brush: #f8fafc;
+}
+
+/* Palette Styling */
+.mfb-dashboard.light .mfd-palette {
+    --mfd-palette-text-color: #0f172a;
+    --mfd-palette-back-color: #ffffff;
+    --text-color: #0f172a;
+    color: #0f172a;
+    background-color: #ffffff;
+}
+
+/* ItemListView & NodeListView Styling */
+.mfb-dashboard.light .mfd-itemlistview {
+    --mfd-listview-text-color: #0f172a;
+    --mfd-listview-back-color: #ffffff;
+    --text-color: #0f172a;
+    color: #0f172a;
+    background-color: #ffffff;
+}

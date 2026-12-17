@@ -1,0 +1,125 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+	<title>MindFusion Dashboards Sample - Gallery</title>
+	<link href="../common/samples.css" rel="stylesheet" />
+	<link href="../themes/dashboards/light.css" rel="stylesheet" />
+	<link href="../themes/ui/common-ui.css" rel="stylesheet" />
+	<link href="../themes/grid/light.css" rel="stylesheet" />
+	<link href="../themes/ui/light.css" rel="stylesheet" />
+	<link href="../themes/scheduler/light.css" rel="stylesheet" />
+	<style>
+		#dashboard .mfd-dashboard-canvas > div {
+			grid-template-columns: 140px 1fr 140px 1fr !important;
+			gap: 12px !important;
+			padding: 12px !important;
+			box-sizing: border-box !important;
+		}
+
+		.mfb-label-widget.category-label {
+			display: flex !important;
+			align-items: center !important;
+			height: 100% !important;
+			background: #1e293b !important;
+			color: #f8fafc !important;
+			font-size: 14px !important;
+			font-weight: 700 !important;
+			text-transform: uppercase !important;
+			letter-spacing: 0.08em !important;
+			border-radius: 6px !important;
+			box-sizing: border-box !important;
+			padding-left: 16px !important;
+		}
+
+		.mfb-label-widget.header-label {
+			display: flex !important;
+			align-items: center !important;
+			height: 100% !important;
+			background: #eff6ff !important;
+			color: #1e40af !important;
+			border: 1px solid #bfdbfe !important;
+			border-radius: 6px 6px 0 0 !important;
+			font-size: 13px !important;
+			font-weight: 700 !important;
+			box-sizing: border-box !important;
+			padding: 6px 10px !important;
+		}
+
+		.mfb-label-widget.code-label {
+			display: flex !important;
+			align-items: center !important;
+			height: 100% !important;
+			background: #f8fafc !important;
+			color: #475569 !important;
+			border: 1px solid #e2e8f0 !important;
+			border-top: none !important;
+			border-radius: 0 0 6px 6px !important;
+			font-family: 'Fira Code', Consolas, Monaco, monospace !important;
+			font-size: 11px !important;
+			font-weight: 500 !important;
+			box-sizing: border-box !important;
+			padding: 6px 10px !important;
+			word-break: break-word !important;
+			line-height: 1.4 !important;
+		}
+	</style>
+</head>
+
+<body>
+	<input type="hidden" id="collapsed" value="true" />
+	<div id="header" style="height: 49px;">
+		<div style="float: left; margin-left: 5px;">
+			<a href="../index.html" style="margin-left: 10px;">Index</a>
+		</div>
+		<div style="float: right; margin-right: 5px;">
+			<a href="Gallery.js" style="margin-right: 10px;">View source</a>
+			<button id="expandButton" onclick="onExpandCollapse()">
+				&lsaquo;
+			</button>
+		</div>
+	</div>
+	<div id="info" style="top: 60px; bottom: 24px; width: 0px;">
+		<div id="infoTab" style="padding: 10px;">
+			<h1>
+				About this sample
+			</h1>
+			<p id="pinfo">
+				This sample demonstrates the full gallery of MindFusion.Dashboards widgets.
+				The responsive 4-column layout arranges widgets in side-by-side pairs, each accompanied by an introductory definition and code snippet card.
+			</p>
+		</div>
+	</div>
+	<div id="content" style="top: 60px; bottom: 24px; right: 0px;">
+		<div style="position: absolute; left: 0; right: 0; top: 0px; bottom: 0px; overflow-y: auto;">
+			<div style="width: 100%; height: 3000px;">
+				<div id="dashboard" style="width: 100%; height: 100%;">
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="footer" style="height: 24px;">
+		<span id="copyright"></span>
+	</div>
+
+	<script src="../scripts/collections.js" type="text/javascript"></script>
+	<script src="../scripts/drawing.js" type="text/javascript"></script>
+	<script src="../scripts/controls.js" type="text/javascript"></script>
+	<script src="../scripts/graphs.js" type="text/javascript"></script>
+	<script src="../scripts/animations.js" type="text/javascript"></script>
+	<script src="../scripts/diagramming.js" type="text/javascript"></script>
+	<script src="../scripts/common.js" type="text/javascript"></script>
+	<script src="../scripts/common-collections.js" type="text/javascript"></script>
+	<script src="../scripts/common-ui.js" type="text/javascript"></script>
+	<script src="../scripts/dataviews.js" type="text/javascript"></script>
+	<script src="../scripts/gauges.js" type="text/javascript"></script>
+	<script src="../scripts/charting.js" type="text/javascript"></script>
+	<script src="../scripts/scheduling.js" type="text/javascript"></script>
+	<script src="../scripts/mapping.js" type="text/javascript"></script>
+	<script src="../scripts/dashboards.js" type="text/javascript"></script>
+	
+	<script type="text/javascript" src="../data/CustomDataSource.js"></script>
+	<script type="text/javascript" src="Gallery.js"></script>
+</body>
+
+</html>

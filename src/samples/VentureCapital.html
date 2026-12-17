@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>MindFusion Dashboard - Venture Capital Portfolio</title>
+    <link href="../common/samples.css" rel="stylesheet" />
+    <link href="../themes/ui/common-ui.css" rel="stylesheet" />
+    <link rel="stylesheet" type="text/css" href="../themes/dashboards/standard.css" />
+    <link rel="stylesheet" type="text/css" href="../themes/ui/standard.css" />
+    <link rel="stylesheet" type="text/css" href="../themes/grid/standard.css" />
+    <link rel="stylesheet" type="text/css" href="../themes/scheduler/standard.css" />
+    <link rel="stylesheet" type="text/css" href="vc_style.css" />
+</head>
+<body>
+    <input type="hidden" id="collapsed" />
+
+    <div id="header" style="height: 49px;">
+        <div style="float: left; margin-left: 5px; line-height: 36px;">
+            <a href="../index.html" style="margin-left: 10px;">Index</a>
+        </div>
+        <div style="float: right; margin-right: 5px; line-height: 36px;">
+            <a href="VentureCapital.js" style="margin-right: 10px;">View source</a>
+            <button id="expandButton" onclick="onExpandCollapse()">
+                &rsaquo;
+            </button>
+        </div>
+    </div>
+
+    <div id="info" style="top: 60px; bottom: 24px;">
+        <div id="infoTab" style="padding: 10px;">
+            <h1>About this sample</h1>
+            <p id="pinfo">
+                This sample demonstrates a Venture Capital Dealflow & Portfolio Analytics dashboard combining KPI metrics, trend charts, partner committee calendar scheduling, interactive sector/stage filters, and tabular investment records.
+            </p>
+        </div>
+    </div>
+
+    <div id="content" style="top: 60px; bottom: 24px; overflow-y: auto;">
+        <div id="app-container" style="min-height: 100%;">
+            <!-- Main Content Area -->
+            <div id="main-content">
+                <!-- Header -->
+                <div class="dashboard-header">
+                    <div>
+                        <h1 class="dashboard-title">Venture Capital Dealflow & Portfolio Analytics</h1>
+                        <div class="dashboard-subtitle">Fund IV Performance, Stage Deployments & Pipeline</div>
+                    </div>
+                </div>
+
+                <!-- Top 8 KPI Dashboard Widget Grid -->
+                <div id="kpi-container" style="height: 225px; width: 100%;">
+                </div>
+
+                <!-- Trend Line Chart Card -->
+                <div class="vc-card chart-card">
+                    <div class="chart-header">
+                        <div class="legend-item">
+                            <div class="legend-dot deployed"></div>
+                            <span>Capital Deployed ($M)</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-dot deals"></div>
+                            <span>Deals Closed (Count)</span>
+                        </div>
+                    </div>
+                    <div id="trend-chart-container">
+                        <canvas id="trendChartCanvas" style="width: 100%; height: 100%;"></canvas>
+                    </div>
+                </div>
+
+                <!-- Portfolio Grid Card -->
+                <div class="vc-card grid-card">
+                    <h3>Portfolio Investments & Stage Summary</h3>
+                    <div id="portfolio-grid-container"></div>
+                </div>
+            </div>
+
+            <!-- Right Sidebar Controls -->
+            <div id="sidebar">
+                <!-- Schedule / Partner Meetings View -->
+                <div class="vc-card schedule-card">
+                    <div class="schedule-header">
+                        <h3>Deal Committee & Meetings</h3>
+                    </div>
+                    <div id="calendar-view"></div>
+                </div>
+
+                <!-- Filters -->
+                <div class="vc-card">
+                    <div class="filter-group">
+                        <label class="filter-label">Sector Filter</label>
+                        <select class="filter-select" id="sectorFilter">
+                            <option value="All">All Sectors</option>
+                            <option value="Enterprise AI">Enterprise AI</option>
+                            <option value="Fintech">Fintech</option>
+                            <option value="HealthTech">HealthTech</option>
+                            <option value="SpaceTech">SpaceTech</option>
+                            <option value="CleanTech">CleanTech</option>
+                            <option value="SaaS / DevTools">SaaS / DevTools</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label class="filter-label">Funding Stage</label>
+                        <select class="filter-select" id="stageFilter">
+                            <option value="All">All Stages</option>
+                            <option value="Seed">Seed</option>
+                            <option value="Series A">Series A</option>
+                            <option value="Series B">Series B</option>
+                            <option value="Series C">Series C</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group" style="margin-bottom: 0;">
+                        <label class="filter-label">Lead Partner</label>
+                        <select class="filter-select" id="partnerFilter">
+                            <option value="All">All Partners</option>
+                            <option value="Elena Rostova">Elena Rostova</option>
+                            <option value="Marcus Vance">Marcus Vance</option>
+                            <option value="Sarah Jenkins">Sarah Jenkins</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Contact / Support Card matching the image -->
+                <div class="support-card">
+                    <div class="support-info">
+                        <h4>Have questions?</h4>
+                        <div class="support-links">
+                            <a href="#" class="support-link">Fund IV Term Sheet</a>
+                            <a href="#" class="support-link">LP Reporting Guide</a>
+                            <a href="#" class="support-link">Contact Managing Partner</a>
+                        </div>
+                    </div>
+                    <div class="partner-avatar"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="footer" style="height: 24px;">
+        <span id="copyright"></span>
+    </div>
+
+    <!-- Script References -->
+    <script src="../scripts/collections.js" type="text/javascript"></script>
+    <script src="../scripts/drawing.js" type="text/javascript"></script>
+    <script src="../scripts/controls.js" type="text/javascript"></script>
+    <script src="../scripts/common.js" type="text/javascript"></script>
+    <script src="../scripts/common-collections.js" type="text/javascript"></script>
+    <script src="../scripts/common-ui.js" type="text/javascript"></script>
+    <script src="../scripts/charting.js" type="text/javascript"></script>
+    <script src="../scripts/animations.js" type="text/javascript"></script>
+    <script src="../scripts/graphs.js" type="text/javascript"></script>
+    <script src="../scripts/diagramming.js" type="text/javascript"></script>
+    <script src="../scripts/dataviews.js" type="text/javascript"></script>
+    <script src="../scripts/dashboards.js" type="text/javascript"></script>
+    <script src="../scripts/scheduling.js" type="text/javascript"></script>
+
+    <script src="../data/VCMockData.js" type="text/javascript"></script>
+    <script src="VentureCapital.js" type="text/javascript"></script>
+
+    <script type="text/javascript" src="../common/samples.js"></script>
+</body>
+</html>

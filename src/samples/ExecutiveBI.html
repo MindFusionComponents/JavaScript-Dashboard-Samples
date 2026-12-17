@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>MindFusion JavaScript Pack - Executive BI Demo</title>
+    <link href="../common/samples.css" rel="stylesheet" />
+
+    <link href="../themes/ui/common-ui.css" rel="stylesheet" />
+    <link rel="stylesheet" type="text/css" href="../themes/grid/standard.css" />
+    <link rel="stylesheet" type="text/css" href="../themes/scheduler/standard.css" />
+    <link rel="stylesheet" type="text/css" href="../themes/ui/standard.css" />
+    <link rel="stylesheet" type="text/css" href="../themes/dashboards/standard.css" />
+</head>
+<body>
+
+    <div id="header" style="height: 49px;">
+		<div style="float: left; margin-left: 5px;">
+			<a href="../index.html" style="margin-left: 10px;">Index</a>
+			Dashboard Mode <select id="mode">
+				<option value="0">View</option>
+				<option value="1" selected>Edit</option>
+			</select>
+		</div>
+		<div style="float: right; margin-right: 5px;">
+			<a href="ExecutiveBI.js" style="margin-right: 10px;">View source</a>
+			<button id="expandButton" onclick="onExpandCollapse()">
+				&rsaquo;
+			</button>
+		</div>
+	</div>
+	<div id="info" style="top: 60px; bottom: 24px;">
+		<div id="infoTab" style="padding: 10px;">
+			<h1>
+				About this sample
+			</h1>
+			<p id="pinfo">
+				Executive Summary - Business Intelligence Dashboard
+			</p>
+		</div>
+	</div>
+	<div id="content" style="top: 60px; bottom: 24px;">
+		<div style="position: absolute; left:0; right: 0; top: 0px; bottom: 0px;">
+			<div id="dashboard" style="width: 100%; height: 100%;">
+			</div>
+		</div>
+	</div>
+	<div id="footer" style="height: 24px;">
+		<span id="copyright"></span>
+	</div>
+
+    <script src="../scripts/collections.js" type="text/javascript"></script>
+    <script src="../scripts/drawing.js" type="text/javascript"></script>
+    <script src="../scripts/controls.js" type="text/javascript"></script>
+    <script src="../scripts/common.js" type="text/javascript"></script>
+    <script src="../scripts/common-collections.js" type="text/javascript"></script>
+    <script src="../scripts/common-ui.js" type="text/javascript"></script>
+    <script src="../scripts/gauges.js" type="text/javascript"></script>
+    <script src="../scripts/charting.js" type="text/javascript"></script>
+    <script src="../scripts/animations.js" type="text/javascript"></script>
+    <script src="../scripts/graphs.js" type="text/javascript"></script>
+    <script src="../scripts/diagramming.js" type="text/javascript"></script>
+    <script src="../scripts/dataviews.js" type="text/javascript"></script>
+    <script src="../scripts/dashboards.js" type="text/javascript"></script>
+
+    <script src="../data/MockDataSource.js" type="text/javascript"></script>
+    <script src="../data/ChartDataSource.js" type="text/javascript"></script>
+    <script src="ExecutiveBI.js" type="text/javascript"></script>
+
+    <script type="text/javascript" src="../common/samples.js"></script>
+</body>
+</html>
