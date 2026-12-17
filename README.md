@@ -18,13 +18,6 @@
 <p align="center">
   A collection of modern, enterprise-grade web dashboards built with pure client-side JavaScript using the <b><a href="https://mindfusion.dev/javascript-pack.html">MindFusion JavaScript Pack</a></b>.
 </p>
-
-<p align="center">
-  <a href="https://mindfusion.dev/javascript-demo.html?sample=ExecutiveBI">
-    <img src="src/assets/screenshots/Dashboards/ExecutiveBI.png" width="900" alt="Executive Summary Business Intelligence Dashboard" style="border-radius: 12px; box-shadow: 0 12px 40px rgba(0,0,0,0.15);" />
-  </a>
-</p>
-
 <p align="center">
   <i>Seamlessly integrate <b>virtualized data grids</b>, <b>interactive multi-series charts</b>, <b>live telemetry gauges</b>, and <b>interactive diagrams</b> into unified, real-time analytics consoles — with zero backend dependencies, rendering datasets of 10,000+ rows smoothly at 60fps.</i>
 </p>
